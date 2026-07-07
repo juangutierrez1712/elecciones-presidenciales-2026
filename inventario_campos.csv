@@ -1,0 +1,110 @@
+﻿ruta,tipo,apariciones,frecuencia_pct,constante,ejemplos
+amb,str,13,100.0,False,05001 | 13001 | 68001 | 54001 | 17001
+camaras,list[1],13,100.0,False,
+camaras.__len__,int (longitud lista),13,100.0,True,1
+camaras[0].cam,str,13,100.0,True,0
+camaras[0].carg,str,13,100.0,True,0
+camaras[0].cargElectos,str,13,100.0,True,0
+camaras[0].cargEmpatados,str,13,100.0,True,0
+camaras[0].cargtota,str,13,100.0,True,
+camaras[0].cir,str,13,100.0,False,0 | 1
+camaras[0].mapagan,list[0],13,100.0,False,
+camaras[0].mapagan.__len__,int (longitud lista),13,100.0,False,0 | 34
+camaras[0].mapagan[0].amb,str,1,7.7,True,60
+camaras[0].mapagan[0].cantotabla,dict[6 keys],1,7.7,False,
+camaras[0].mapagan[0].cantotabla.apecan,str,1,7.7,True,CEPEDA CASTRO
+camaras[0].mapagan[0].cantotabla.apecan2,str,1,7.7,True,QUILCUE VIVAS
+camaras[0].mapagan[0].cantotabla.codcan,str,1,7.7,True,1
+camaras[0].mapagan[0].cantotabla.nomcan,str,1,7.7,True,IVÁN
+camaras[0].mapagan[0].cantotabla.nomcan2,str,1,7.7,True,AIDA MARINA
+camaras[0].mapagan[0].cantotabla.sorteo,str,1,7.7,True,1
+camaras[0].mapagan[0].carg,str,1,7.7,True,0
+camaras[0].mapagan[0].codpar,str,1,7.7,True,7
+camaras[0].mapagan[0].hayEmpate,str,1,7.7,True,0
+camaras[0].mapagan[0].mesesc,str,1,7.7,True,176
+camaras[0].mapagan[0].nombre,str,1,7.7,True,AMAZONAS
+camaras[0].mapagan[0].pmesesc,str,1,7.7,True,100%
+camaras[0].mapagan[0].pvot,str,1,7.7,True,"55,31%"
+camaras[0].mapagan[0].pvotant,str,1,7.7,True,"44,62%"
+camaras[0].mapagan[0].vot,str,1,7.7,True,13954
+camaras[0].mapagan[0].votant,str,1,7.7,True,25557
+camaras[0].mapagan[0].votcan,str,1,7.7,True,24748
+camaras[0].partotabla,list[13],13,100.0,False,
+camaras[0].partotabla.__len__,int (longitud lista),13,100.0,True,13
+camaras[0].partotabla[0].act,dict[8 keys],13,100.0,False,
+camaras[0].partotabla[0].act.cam,str,13,100.0,True,0
+camaras[0].partotabla[0].act.cantotabla,list[1],13,100.0,False,
+camaras[0].partotabla[0].act.cantotabla.__len__,int (longitud lista),13,100.0,True,1
+camaras[0].partotabla[0].act.cantotabla[0].amb,str,13,100.0,False,05001 | 13001 | 68001 | 54001 | 17001
+camaras[0].partotabla[0].act.cantotabla[0].apecan,str,13,100.0,False,CEPEDA CASTRO | DE LA ESPRIELLA
+camaras[0].partotabla[0].act.cantotabla[0].apecan2,str,13,100.0,False,QUILCUE VIVAS | RESTREPO ABONDANO
+camaras[0].partotabla[0].act.cantotabla[0].carg,str,13,100.0,True,0
+camaras[0].partotabla[0].act.cantotabla[0].cedula,str,13,100.0,False,79262397 | 11004242
+camaras[0].partotabla[0].act.cantotabla[0].codcan,str,13,100.0,False,1 | 4
+camaras[0].partotabla[0].act.cantotabla[0].empate,str,13,100.0,True,0
+camaras[0].partotabla[0].act.cantotabla[0].nomcan,str,13,100.0,False,IVÁN | ABELARDO
+camaras[0].partotabla[0].act.cantotabla[0].nomcan2,str,13,100.0,False,AIDA MARINA | JOSÉ MANUEL
+camaras[0].partotabla[0].act.cantotabla[0].pref,str,13,100.0,True,1
+camaras[0].partotabla[0].act.cantotabla[0].pvot,str,13,100.0,False,"57,28% | 50,47% | 74,24% | 47,64% | 74,49%"
+camaras[0].partotabla[0].act.cantotabla[0].sorteo,str,13,100.0,False,1 | 5
+camaras[0].partotabla[0].act.cantotabla[0].vot,str,13,100.0,False,239504 | 104497 | 5531 | 12040 | 29900
+camaras[0].partotabla[0].act.carg,str,13,100.0,True,0
+camaras[0].partotabla[0].act.cargElectos,str,13,100.0,True,0
+camaras[0].partotabla[0].act.cargEmpatados,str,13,100.0,True,0
+camaras[0].partotabla[0].act.codpar,str,13,100.0,False,7 | 10
+camaras[0].partotabla[0].act.pvot,str,13,100.0,False,"57,28% | 50,47% | 74,24% | 47,64% | 74,49%"
+camaras[0].partotabla[0].act.vot,str,13,100.0,False,239504 | 104497 | 5531 | 12040 | 29900
+camaras[0].totales,dict[1 keys],13,100.0,False,
+camaras[0].totales.act,dict[13 keys],13,100.0,False,
+camaras[0].totales.act.pvotant,str,13,100.0,False,"48,54% | 55,77% | 37,56% | 53,65% | 46,49%"
+camaras[0].totales.act.pvotbla,str,13,100.0,False,"1,89% | 1,48% | 1,62% | 3,30% | 1,96%"
+camaras[0].totales.act.pvotcam,str,13,100.0,True,0%
+camaras[0].totales.act.pvotcan,str,13,100.0,False,"98,10% | 98,51% | 98,37% | 96,69% | 98,03%"
+camaras[0].totales.act.pvotnma,str,13,100.0,False,"0,12% | 0,15% | 0,30% | 0,39% | 0,36%"
+camaras[0].totales.act.pvotnul,str,13,100.0,False,"0,46% | 0,60% | 0,50% | 2,13% | 2,08%"
+camaras[0].totales.act.pvotval,str,13,100.0,False,"99,40% | 99,24% | 99,18% | 97,46% | 97,55%"
+camaras[0].totales.act.votant,str,13,100.0,False,420599 | 208585 | 7511 | 25927 | 41145
+camaras[0].totales.act.votbla,str,13,100.0,False,7905 | 3075 | 121 | 835 | 789
+camaras[0].totales.act.votcan,str,13,100.0,False,410205 | 203933 | 7329 | 24436 | 39349
+camaras[0].totales.act.votnma,str,13,100.0,False,545 | 314 | 23 | 102 | 150
+camaras[0].totales.act.votnul,str,13,100.0,False,1944 | 1263 | 38 | 554 | 857
+camaras[0].totales.act.votval,str,13,100.0,False,418110 | 207008 | 7450 | 25271 | 40138
+dept,str,13,100.0,False,05 | 13 | 68 | 54 | 17
+elec,str,13,100.0,True,1
+historico,list[23],13,100.0,False,
+historico.__len__,int (longitud lista),13,100.0,False,23 | 16 | 13 | 14 | 24
+historico[0].mdhm,str,13,100.0,False,05311756 | 05311726 | 05311711 | 05311725 | 05311755
+historico[0].mesesc,str,13,100.0,False,2517 | 1089 | 63 | 149 | 269
+historico[0].mesfalt,str,13,100.0,False,1 | 2 | 4
+historico[0].numact,str,13,100.0,False,22 | 15 | 12 | 13 | 23
+historico[0].numdep,str,13,100.0,False,23 | 16 | 12 | 14 | 20
+historico[0].pvotant,str,13,100.0,True,
+iscircus,str,13,100.0,False,0 | 1
+mdhm,str,13,100.0,False,05311806 | 05311741 | 05311716 | 05311730 | 05311816
+numact,str,13,100.0,False,23 | 16 | 13 | 14 | 24
+numdep,str,13,100.0,False,25 | 19 | 13 | 15 | 27
+shc,str,13,100.0,True,0
+tope,str,13,100.0,False,1 | 2
+totales,dict[1 keys],13,100.0,False,
+totales.act,dict[21 keys],13,100.0,False,
+totales.act.absten,str,13,100.0,False,445848 | 165419 | 12482 | 22398 | 47342
+totales.act.carg,str,13,100.0,True,0
+totales.act.cargElectos,str,13,100.0,True,0
+totales.act.cargEmpatados,str,13,100.0,True,0
+totales.act.cargtota,str,13,100.0,True,0
+totales.act.centota,str,13,100.0,False,866447 | 374004 | 19993 | 48325 | 88487
+totales.act.meserr,str,13,100.0,True,0
+totales.act.mesesc,str,13,100.0,False,2518 | 1090 | 64 | 150 | 271
+totales.act.metota,str,13,100.0,False,2518 | 1090 | 64 | 150 | 271
+totales.act.pabsten,str,13,100.0,False,"51,45% | 44,22% | 62,43% | 46,34% | 53,50%"
+totales.act.pmesesc,str,13,100.0,True,100%
+totales.act.pvotant,str,13,100.0,False,"48,54% | 55,77% | 37,56% | 53,65% | 46,49%"
+totales.act.pvotblan,str,13,100.0,False,"1,89% | 1,48% | 1,62% | 3,30% | 1,96%"
+totales.act.pvotnma,str,13,100.0,False,"0,12% | 0,15% | 0,30% | 0,39% | 0,36%"
+totales.act.pvotnul,str,13,100.0,False,"0,46% | 0,60% | 0,50% | 2,13% | 2,08%"
+totales.act.pvotval,str,13,100.0,False,"99,40% | 99,24% | 99,18% | 97,46% | 97,55%"
+totales.act.votant,str,13,100.0,False,420599 | 208585 | 7511 | 25927 | 41145
+totales.act.votblan,str,13,100.0,False,7905 | 3075 | 121 | 835 | 789
+totales.act.votnma,str,13,100.0,False,545 | 314 | 23 | 102 | 150
+totales.act.votnul,str,13,100.0,False,1944 | 1263 | 38 | 554 | 857
+totales.act.votval,str,13,100.0,False,418110 | 207008 | 7450 | 25271 | 40138

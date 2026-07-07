@@ -1,0 +1,47 @@
+{
+  "fecha": "2026-06-03T16:30:53.563883",
+  "patron_url": "https://resultados.registraduria.gov.co/json/ACT/PR/{codigo}.json",
+  "config": {
+    "config.json": {
+      "alert": {
+        "isActive": false,
+        "message": {
+          "es": "Esta web estará disponible a partir del 31 de mayo a las <br/><span>16:00h UTC-5.</span>"
+        }
+      },
+      "appStoreLinks": {
+        "android": "https://play.google.com/store/apps/details?id=co.registraduria.gov.elecciones.presidencia.colombia2026",
+        "ios": "https://apps.apple.com/us/app/elecciones-presidenciales-2026/id6767249153"
+      },
+      "grupo": 2,
+      "i18n": {
+        "version": 0
+      },
+      "id": "688144d2bbf439ba2cc4ba79",
+      "isOpen": true,
+      "minScrutinyDisplayPercentage": 0,
+      "numeroDeAvance": 0,
+      "numeroDeFase": 2,
+      "polling": {
+        "interval_MS": 5000,
+        "isActive": true
+      },
+      "showMostVotedCandidates": false,
+      "showCargos": false,
+      "showCargosPorEleccion": [
+        {
+          "elec": 9,
+          "show": false
+        }
+      ],
+      "source": "act",
+      "version": 1,
+      "versionNomenclator": 1,
+      "versionPartidosColor": 0,
+      "waterMark": {}
+    }
+  },
+  "territorios_con_datos": [
+    "16001"
+  ]
+}

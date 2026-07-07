@@ -1,0 +1,51 @@
+# ── Resultados generados por los scripts ─────────────────────────────────────
+# No se suben por tamaño o porque se regeneran corriendo los scripts
+
+presidencial_departamentos.csv
+presidencial_departamentos.xlsx
+presidencial_departamentosv2.csv
+presidencial_departamentosv2.xlsx
+presidencial_municipios.csv
+presidencial_municipios.xlsx
+presidencial_municipiosv2.csv
+presidencial_municipiosv2.xlsx
+resumen_departamentos.csv
+resumen_municipios.csv
+municipios_sin_datos.txt
+
+# Reportes de exploración con timestamp (se regeneran)
+exploracion_presidencial_*.json
+
+# ── Archivos de segunda vuelta (van en su propia carpeta) ─────────────────────
+segunda vuelta/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Entornos virtuales
+env/
+venv/
+.venv/
+Lib/
+Scripts/
+Include/
+
+# ── Sistema operativo ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Editores ──────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo

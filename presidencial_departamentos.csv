@@ -1,0 +1,545 @@
+﻿dpto_ccdgo,departamento,amb,censo_electoral,votantes,porcentaje_votantes,abstencion,porcentaje_abstencion,votos_validos,porcentaje_validos,codpar,codcan,cedula,candidato,vicepresidente,votos,porcentaje_votos,candidato_ganador
+00,Nacional,00,41421973,23978304,"57,88%",17443669,"42,11%",23685329,"98,77%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,10361499,"43,74%",Abelardo De La Espriella Osorio
+00,Nacional,00,41421973,23978304,"57,88%",17443669,"42,11%",23685329,"98,77%",,,,Votos No Marcados,,47586,"0,19%",Abelardo De La Espriella Osorio
+00,Nacional,00,41421973,23978304,"57,88%",17443669,"42,11%",23685329,"98,77%",,,,Votos Nulos,,245389,"1,02%",Abelardo De La Espriella Osorio
+00,Nacional,00,41421973,23978304,"57,88%",17443669,"42,11%",23685329,"98,77%",,,,Votos en Blanco,,406970,"1,71%",Abelardo De La Espriella Osorio
+00,Nacional,00,41421973,23978304,"57,88%",17443669,"42,11%",23685329,"98,77%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,5627,"0,02%",Abelardo De La Espriella Osorio
+00,Nacional,00,41421973,23978304,"57,88%",17443669,"42,11%",23685329,"98,77%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,13270,"0,05%",Abelardo De La Espriella Osorio
+00,Nacional,00,41421973,23978304,"57,88%",17443669,"42,11%",23685329,"98,77%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,14108,"0,05%",Abelardo De La Espriella Osorio
+00,Nacional,00,41421973,23978304,"57,88%",17443669,"42,11%",23685329,"98,77%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,19889,"0,08%",Abelardo De La Espriella Osorio
+00,Nacional,00,41421973,23978304,"57,88%",17443669,"42,11%",23685329,"98,77%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,12694,"0,05%",Abelardo De La Espriella Osorio
+00,Nacional,00,41421973,23978304,"57,88%",17443669,"42,11%",23685329,"98,77%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,53839,"0,22%",Abelardo De La Espriella Osorio
+00,Nacional,00,41421973,23978304,"57,88%",17443669,"42,11%",23685329,"98,77%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,206140,"0,87%",Abelardo De La Espriella Osorio
+00,Nacional,00,41421973,23978304,"57,88%",17443669,"42,11%",23685329,"98,77%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,225517,"0,95%",Abelardo De La Espriella Osorio
+00,Nacional,00,41421973,23978304,"57,88%",17443669,"42,11%",23685329,"98,77%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,1009073,"4,26%",Abelardo De La Espriella Osorio
+00,Nacional,00,41421973,23978304,"57,88%",17443669,"42,11%",23685329,"98,77%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,1639685,"6,92%",Abelardo De La Espriella Osorio
+00,Nacional,00,41421973,23978304,"57,88%",17443669,"42,11%",23685329,"98,77%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,9688361,"40,90%",Abelardo De La Espriella Osorio
+00,Nacional,00,41421973,23978304,"57,88%",17443669,"42,11%",23685329,"98,77%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,28657,"0,12%",Abelardo De La Espriella Osorio
+05,Antioquia,01,5448240,3209520,"58,90%",2238720,"41,09%",3170236,"98,77%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,1948,"0,06%",Abelardo De La Espriella Osorio
+05,Antioquia,01,5448240,3209520,"58,90%",2238720,"41,09%",3170236,"98,77%",,,,Votos Nulos,,31097,"0,96%",Abelardo De La Espriella Osorio
+05,Antioquia,01,5448240,3209520,"58,90%",2238720,"41,09%",3170236,"98,77%",,,,Votos en Blanco,,60539,"1,90%",Abelardo De La Espriella Osorio
+05,Antioquia,01,5448240,3209520,"58,90%",2238720,"41,09%",3170236,"98,77%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,755,"0,02%",Abelardo De La Espriella Osorio
+05,Antioquia,01,5448240,3209520,"58,90%",2238720,"41,09%",3170236,"98,77%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,1282,"0,04%",Abelardo De La Espriella Osorio
+05,Antioquia,01,5448240,3209520,"58,90%",2238720,"41,09%",3170236,"98,77%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,1768,"0,05%",Abelardo De La Espriella Osorio
+05,Antioquia,01,5448240,3209520,"58,90%",2238720,"41,09%",3170236,"98,77%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,2783,"0,08%",Abelardo De La Espriella Osorio
+05,Antioquia,01,5448240,3209520,"58,90%",2238720,"41,09%",3170236,"98,77%",,,,Votos No Marcados,,8187,"0,25%",Abelardo De La Espriella Osorio
+05,Antioquia,01,5448240,3209520,"58,90%",2238720,"41,09%",3170236,"98,77%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,4542,"0,14%",Abelardo De La Espriella Osorio
+05,Antioquia,01,5448240,3209520,"58,90%",2238720,"41,09%",3170236,"98,77%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,13482,"0,42%",Abelardo De La Espriella Osorio
+05,Antioquia,01,5448240,3209520,"58,90%",2238720,"41,09%",3170236,"98,77%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,30271,"0,95%",Abelardo De La Espriella Osorio
+05,Antioquia,01,5448240,3209520,"58,90%",2238720,"41,09%",3170236,"98,77%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,225072,"7,09%",Abelardo De La Espriella Osorio
+05,Antioquia,01,5448240,3209520,"58,90%",2238720,"41,09%",3170236,"98,77%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,294322,"9,28%",Abelardo De La Espriella Osorio
+05,Antioquia,01,5448240,3209520,"58,90%",2238720,"41,09%",3170236,"98,77%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,805652,"25,41%",Abelardo De La Espriella Osorio
+05,Antioquia,01,5448240,3209520,"58,90%",2238720,"41,09%",3170236,"98,77%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,1723406,"54,36%",Abelardo De La Espriella Osorio
+05,Antioquia,01,5448240,3209520,"58,90%",2238720,"41,09%",3170236,"98,77%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,4414,"0,13%",Abelardo De La Espriella Osorio
+08,Atlántico,03,2129515,1060147,"49,78%",1069368,"50,21%",1053684,"99,39%",,,,Votos No Marcados,,1728,"0,16%",Iván Cepeda Castro
+08,Atlántico,03,2129515,1060147,"49,78%",1069368,"50,21%",1053684,"99,39%",,,,Votos Nulos,,4735,"0,44%",Iván Cepeda Castro
+08,Atlántico,03,2129515,1060147,"49,78%",1069368,"50,21%",1053684,"99,39%",,,,Votos en Blanco,,12333,"1,17%",Iván Cepeda Castro
+08,Atlántico,03,2129515,1060147,"49,78%",1069368,"50,21%",1053684,"99,39%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,230,"0,02%",Iván Cepeda Castro
+08,Atlántico,03,2129515,1060147,"49,78%",1069368,"50,21%",1053684,"99,39%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,308,"0,02%",Iván Cepeda Castro
+08,Atlántico,03,2129515,1060147,"49,78%",1069368,"50,21%",1053684,"99,39%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,508,"0,04%",Iván Cepeda Castro
+08,Atlántico,03,2129515,1060147,"49,78%",1069368,"50,21%",1053684,"99,39%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,606,"0,05%",Iván Cepeda Castro
+08,Atlántico,03,2129515,1060147,"49,78%",1069368,"50,21%",1053684,"99,39%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,305,"0,02%",Iván Cepeda Castro
+08,Atlántico,03,2129515,1060147,"49,78%",1069368,"50,21%",1053684,"99,39%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,2064,"0,19%",Iván Cepeda Castro
+08,Atlántico,03,2129515,1060147,"49,78%",1069368,"50,21%",1053684,"99,39%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,2684,"0,25%",Iván Cepeda Castro
+08,Atlántico,03,2129515,1060147,"49,78%",1069368,"50,21%",1053684,"99,39%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,3296,"0,31%",Iván Cepeda Castro
+08,Atlántico,03,2129515,1060147,"49,78%",1069368,"50,21%",1053684,"99,39%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,20940,"1,98%",Iván Cepeda Castro
+08,Atlántico,03,2129515,1060147,"49,78%",1069368,"50,21%",1053684,"99,39%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,27808,"2,63%",Iván Cepeda Castro
+08,Atlántico,03,2129515,1060147,"49,78%",1069368,"50,21%",1053684,"99,39%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,432784,"41,07%",Iván Cepeda Castro
+08,Atlántico,03,2129515,1060147,"49,78%",1069368,"50,21%",1053684,"99,39%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,549193,"52,12%",Iván Cepeda Castro
+08,Atlántico,03,2129515,1060147,"49,78%",1069368,"50,21%",1053684,"99,39%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,625,"0,05%",Iván Cepeda Castro
+11,"Bogotá, D.C.",16,6076599,4130084,"67,96%",1946515,"32,03%",4094508,"99,13%",,,,Votos Nulos,,33279,"0,80%",Iván Cepeda Castro
+11,"Bogotá, D.C.",16,6076599,4130084,"67,96%",1946515,"32,03%",4094508,"99,13%",,,,Votos en Blanco,,70144,"1,71%",Iván Cepeda Castro
+11,"Bogotá, D.C.",16,6076599,4130084,"67,96%",1946515,"32,03%",4094508,"99,13%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,827,"0,02%",Iván Cepeda Castro
+11,"Bogotá, D.C.",16,6076599,4130084,"67,96%",1946515,"32,03%",4094508,"99,13%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,1251,"0,03%",Iván Cepeda Castro
+11,"Bogotá, D.C.",16,6076599,4130084,"67,96%",1946515,"32,03%",4094508,"99,13%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,1815,"0,04%",Iván Cepeda Castro
+11,"Bogotá, D.C.",16,6076599,4130084,"67,96%",1946515,"32,03%",4094508,"99,13%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,2488,"0,06%",Iván Cepeda Castro
+11,"Bogotá, D.C.",16,6076599,4130084,"67,96%",1946515,"32,03%",4094508,"99,13%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,2679,"0,06%",Iván Cepeda Castro
+11,"Bogotá, D.C.",16,6076599,4130084,"67,96%",1946515,"32,03%",4094508,"99,13%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,102440,"2,50%",Iván Cepeda Castro
+11,"Bogotá, D.C.",16,6076599,4130084,"67,96%",1946515,"32,03%",4094508,"99,13%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,6449,"0,15%",Iván Cepeda Castro
+11,"Bogotá, D.C.",16,6076599,4130084,"67,96%",1946515,"32,03%",4094508,"99,13%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,22090,"0,53%",Iván Cepeda Castro
+11,"Bogotá, D.C.",16,6076599,4130084,"67,96%",1946515,"32,03%",4094508,"99,13%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,258410,"6,31%",Iván Cepeda Castro
+11,"Bogotá, D.C.",16,6076599,4130084,"67,96%",1946515,"32,03%",4094508,"99,13%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,372142,"9,08%",Iván Cepeda Castro
+11,"Bogotá, D.C.",16,6076599,4130084,"67,96%",1946515,"32,03%",4094508,"99,13%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,1543517,"37,69%",Iván Cepeda Castro
+11,"Bogotá, D.C.",16,6076599,4130084,"67,96%",1946515,"32,03%",4094508,"99,13%",,,,Votos No Marcados,,2297,"0,05%",Iván Cepeda Castro
+11,"Bogotá, D.C.",16,6076599,4130084,"67,96%",1946515,"32,03%",4094508,"99,13%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,4007,"0,09%",Iván Cepeda Castro
+11,"Bogotá, D.C.",16,6076599,4130084,"67,96%",1946515,"32,03%",4094508,"99,13%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,1706249,"41,67%",Iván Cepeda Castro
+13,Bolívar,05,1791159,827020,"46,17%",964139,"53,82%",820699,"99,23%",,,,Votos No Marcados,,1779,"0,21%",Iván Cepeda Castro
+13,Bolívar,05,1791159,827020,"46,17%",964139,"53,82%",820699,"99,23%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,443226,"54,00%",Iván Cepeda Castro
+13,Bolívar,05,1791159,827020,"46,17%",964139,"53,82%",820699,"99,23%",,,,Votos en Blanco,,13281,"1,61%",Iván Cepeda Castro
+13,Bolívar,05,1791159,827020,"46,17%",964139,"53,82%",820699,"99,23%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,189,"0,02%",Iván Cepeda Castro
+13,Bolívar,05,1791159,827020,"46,17%",964139,"53,82%",820699,"99,23%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,332,"0,04%",Iván Cepeda Castro
+13,Bolívar,05,1791159,827020,"46,17%",964139,"53,82%",820699,"99,23%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,431,"0,05%",Iván Cepeda Castro
+13,Bolívar,05,1791159,827020,"46,17%",964139,"53,82%",820699,"99,23%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,532,"0,06%",Iván Cepeda Castro
+13,Bolívar,05,1791159,827020,"46,17%",964139,"53,82%",820699,"99,23%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,569,"0,06%",Iván Cepeda Castro
+13,Bolívar,05,1791159,827020,"46,17%",964139,"53,82%",820699,"99,23%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,912,"0,11%",Iván Cepeda Castro
+13,Bolívar,05,1791159,827020,"46,17%",964139,"53,82%",820699,"99,23%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,2343,"0,28%",Iván Cepeda Castro
+13,Bolívar,05,1791159,827020,"46,17%",964139,"53,82%",820699,"99,23%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,2631,"0,32%",Iván Cepeda Castro
+13,Bolívar,05,1791159,827020,"46,17%",964139,"53,82%",820699,"99,23%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,4167,"0,50%",Iván Cepeda Castro
+13,Bolívar,05,1791159,827020,"46,17%",964139,"53,82%",820699,"99,23%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,15690,"1,91%",Iván Cepeda Castro
+13,Bolívar,05,1791159,827020,"46,17%",964139,"53,82%",820699,"99,23%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,23822,"2,90%",Iván Cepeda Castro
+13,Bolívar,05,1791159,827020,"46,17%",964139,"53,82%",820699,"99,23%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,312574,"38,08%",Iván Cepeda Castro
+13,Bolívar,05,1791159,827020,"46,17%",964139,"53,82%",820699,"99,23%",,,,Votos Nulos,,4542,"0,54%",Iván Cepeda Castro
+15,Boyacá,07,1039293,677633,"65,20%",361660,"34,79%",669162,"98,74%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,216425,"32,34%",Abelardo De La Espriella Osorio
+15,Boyacá,07,1039293,677633,"65,20%",361660,"34,79%",669162,"98,74%",,,,Votos Nulos,,7362,"1,08%",Abelardo De La Espriella Osorio
+15,Boyacá,07,1039293,677633,"65,20%",361660,"34,79%",669162,"98,74%",,,,Votos en Blanco,,10340,"1,54%",Abelardo De La Espriella Osorio
+15,Boyacá,07,1039293,677633,"65,20%",361660,"34,79%",669162,"98,74%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,151,"0,02%",Abelardo De La Espriella Osorio
+15,Boyacá,07,1039293,677633,"65,20%",361660,"34,79%",669162,"98,74%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,250,"0,03%",Abelardo De La Espriella Osorio
+15,Boyacá,07,1039293,677633,"65,20%",361660,"34,79%",669162,"98,74%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,311,"0,04%",Abelardo De La Espriella Osorio
+15,Boyacá,07,1039293,677633,"65,20%",361660,"34,79%",669162,"98,74%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,436,"0,06%",Abelardo De La Espriella Osorio
+15,Boyacá,07,1039293,677633,"65,20%",361660,"34,79%",669162,"98,74%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,670,"0,10%",Abelardo De La Espriella Osorio
+15,Boyacá,07,1039293,677633,"65,20%",361660,"34,79%",669162,"98,74%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,937,"0,14%",Abelardo De La Espriella Osorio
+15,Boyacá,07,1039293,677633,"65,20%",361660,"34,79%",669162,"98,74%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,1161,"0,17%",Abelardo De La Espriella Osorio
+15,Boyacá,07,1039293,677633,"65,20%",361660,"34,79%",669162,"98,74%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,6083,"0,90%",Abelardo De La Espriella Osorio
+15,Boyacá,07,1039293,677633,"65,20%",361660,"34,79%",669162,"98,74%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,8175,"1,22%",Abelardo De La Espriella Osorio
+15,Boyacá,07,1039293,677633,"65,20%",361660,"34,79%",669162,"98,74%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,28853,"4,31%",Abelardo De La Espriella Osorio
+15,Boyacá,07,1039293,677633,"65,20%",361660,"34,79%",669162,"98,74%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,57602,"8,60%",Abelardo De La Espriella Osorio
+15,Boyacá,07,1039293,677633,"65,20%",361660,"34,79%",669162,"98,74%",,,,Votos No Marcados,,1109,"0,16%",Abelardo De La Espriella Osorio
+15,Boyacá,07,1039293,677633,"65,20%",361660,"34,79%",669162,"98,74%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,337768,"50,47%",Abelardo De La Espriella Osorio
+17,Caldas,09,828671,502807,"60,67%",325864,"39,32%",491259,"97,70%",,,,Votos No Marcados,,1829,"0,36%",Abelardo De La Espriella Osorio
+17,Caldas,09,828671,502807,"60,67%",325864,"39,32%",491259,"97,70%",,,,Votos en Blanco,,9832,"2,00%",Abelardo De La Espriella Osorio
+17,Caldas,09,828671,502807,"60,67%",325864,"39,32%",491259,"97,70%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,218852,"44,54%",Abelardo De La Espriella Osorio
+17,Caldas,09,828671,502807,"60,67%",325864,"39,32%",491259,"97,70%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,146202,"29,76%",Abelardo De La Espriella Osorio
+17,Caldas,09,828671,502807,"60,67%",325864,"39,32%",491259,"97,70%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,61889,"12,59%",Abelardo De La Espriella Osorio
+17,Caldas,09,828671,502807,"60,67%",325864,"39,32%",491259,"97,70%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,26703,"5,43%",Abelardo De La Espriella Osorio
+17,Caldas,09,828671,502807,"60,67%",325864,"39,32%",491259,"97,70%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,13812,"2,81%",Abelardo De La Espriella Osorio
+17,Caldas,09,828671,502807,"60,67%",325864,"39,32%",491259,"97,70%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,6093,"1,24%",Abelardo De La Espriella Osorio
+17,Caldas,09,828671,502807,"60,67%",325864,"39,32%",491259,"97,70%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,4908,"0,99%",Abelardo De La Espriella Osorio
+17,Caldas,09,828671,502807,"60,67%",325864,"39,32%",491259,"97,70%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,1098,"0,22%",Abelardo De La Espriella Osorio
+17,Caldas,09,828671,502807,"60,67%",325864,"39,32%",491259,"97,70%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,611,"0,12%",Abelardo De La Espriella Osorio
+17,Caldas,09,828671,502807,"60,67%",325864,"39,32%",491259,"97,70%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,468,"0,09%",Abelardo De La Espriella Osorio
+17,Caldas,09,828671,502807,"60,67%",325864,"39,32%",491259,"97,70%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,359,"0,07%",Abelardo De La Espriella Osorio
+17,Caldas,09,828671,502807,"60,67%",325864,"39,32%",491259,"97,70%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,285,"0,05%",Abelardo De La Espriella Osorio
+17,Caldas,09,828671,502807,"60,67%",325864,"39,32%",491259,"97,70%",,,,Votos Nulos,,9719,"1,93%",Abelardo De La Espriella Osorio
+17,Caldas,09,828671,502807,"60,67%",325864,"39,32%",491259,"97,70%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,147,"0,02%",Abelardo De La Espriella Osorio
+18,Caquetá,44,327418,174993,"53,44%",152425,"46,55%",171296,"97,88%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,4048,"2,36%",Abelardo De La Espriella Osorio
+18,Caquetá,44,327418,174993,"53,44%",152425,"46,55%",171296,"97,88%",,,,Votos No Marcados,,990,"0,56%",Abelardo De La Espriella Osorio
+18,Caquetá,44,327418,174993,"53,44%",152425,"46,55%",171296,"97,88%",,,,Votos Nulos,,2707,"1,54%",Abelardo De La Espriella Osorio
+18,Caquetá,44,327418,174993,"53,44%",152425,"46,55%",171296,"97,88%",,,,Votos en Blanco,,4945,"2,88%",Abelardo De La Espriella Osorio
+18,Caquetá,44,327418,174993,"53,44%",152425,"46,55%",171296,"97,88%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,69,"0,04%",Abelardo De La Espriella Osorio
+18,Caquetá,44,327418,174993,"53,44%",152425,"46,55%",171296,"97,88%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,135,"0,07%",Abelardo De La Espriella Osorio
+18,Caquetá,44,327418,174993,"53,44%",152425,"46,55%",171296,"97,88%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,148,"0,08%",Abelardo De La Espriella Osorio
+18,Caquetá,44,327418,174993,"53,44%",152425,"46,55%",171296,"97,88%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,182,"0,10%",Abelardo De La Espriella Osorio
+18,Caquetá,44,327418,174993,"53,44%",152425,"46,55%",171296,"97,88%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,252,"0,14%",Abelardo De La Espriella Osorio
+18,Caquetá,44,327418,174993,"53,44%",152425,"46,55%",171296,"97,88%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,375,"0,21%",Abelardo De La Espriella Osorio
+18,Caquetá,44,327418,174993,"53,44%",152425,"46,55%",171296,"97,88%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,440,"0,25%",Abelardo De La Espriella Osorio
+18,Caquetá,44,327418,174993,"53,44%",152425,"46,55%",171296,"97,88%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,879,"0,51%",Abelardo De La Espriella Osorio
+18,Caquetá,44,327418,174993,"53,44%",152425,"46,55%",171296,"97,88%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,3346,"1,95%",Abelardo De La Espriella Osorio
+18,Caquetá,44,327418,174993,"53,44%",152425,"46,55%",171296,"97,88%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,8226,"4,80%",Abelardo De La Espriella Osorio
+18,Caquetá,44,327418,174993,"53,44%",152425,"46,55%",171296,"97,88%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,66468,"38,80%",Abelardo De La Espriella Osorio
+18,Caquetá,44,327418,174993,"53,44%",152425,"46,55%",171296,"97,88%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,81783,"47,74%",Abelardo De La Espriella Osorio
+19,Cauca,11,1075975,696829,"64,76%",379146,"35,23%",677203,"97,18%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,559,"0,08%",Iván Cepeda Castro
+19,Cauca,11,1075975,696829,"64,76%",379146,"35,23%",677203,"97,18%",,,,Votos en Blanco,,16433,"2,42%",Iván Cepeda Castro
+19,Cauca,11,1075975,696829,"64,76%",379146,"35,23%",677203,"97,18%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,256,"0,03%",Iván Cepeda Castro
+19,Cauca,11,1075975,696829,"64,76%",379146,"35,23%",677203,"97,18%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,402,"0,05%",Iván Cepeda Castro
+19,Cauca,11,1075975,696829,"64,76%",379146,"35,23%",677203,"97,18%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,741,"0,10%",Iván Cepeda Castro
+19,Cauca,11,1075975,696829,"64,76%",379146,"35,23%",677203,"97,18%",,,,Votos Nulos,,15568,"2,23%",Iván Cepeda Castro
+19,Cauca,11,1075975,696829,"64,76%",379146,"35,23%",677203,"97,18%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,1220,"0,18%",Iván Cepeda Castro
+19,Cauca,11,1075975,696829,"64,76%",379146,"35,23%",677203,"97,18%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,822,"0,12%",Iván Cepeda Castro
+19,Cauca,11,1075975,696829,"64,76%",379146,"35,23%",677203,"97,18%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,3988,"0,58%",Iván Cepeda Castro
+19,Cauca,11,1075975,696829,"64,76%",379146,"35,23%",677203,"97,18%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,5177,"0,76%",Iván Cepeda Castro
+19,Cauca,11,1075975,696829,"64,76%",379146,"35,23%",677203,"97,18%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,12037,"1,77%",Iván Cepeda Castro
+19,Cauca,11,1075975,696829,"64,76%",379146,"35,23%",677203,"97,18%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,40343,"5,95%",Iván Cepeda Castro
+19,Cauca,11,1075975,696829,"64,76%",379146,"35,23%",677203,"97,18%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,131175,"19,37%",Iván Cepeda Castro
+19,Cauca,11,1075975,696829,"64,76%",379146,"35,23%",677203,"97,18%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,462794,"68,33%",Iván Cepeda Castro
+19,Cauca,11,1075975,696829,"64,76%",379146,"35,23%",677203,"97,18%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,1256,"0,18%",Iván Cepeda Castro
+19,Cauca,11,1075975,696829,"64,76%",379146,"35,23%",677203,"97,18%",,,,Votos No Marcados,,4058,"0,58%",Iván Cepeda Castro
+20,Cesar,12,929139,488601,"52,58%",440538,"47,41%",482856,"98,82%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,370,"0,07%",Iván Cepeda Castro
+20,Cesar,12,929139,488601,"52,58%",440538,"47,41%",482856,"98,82%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,319,"0,06%",Iván Cepeda Castro
+20,Cesar,12,929139,488601,"52,58%",440538,"47,41%",482856,"98,82%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,241,"0,04%",Iván Cepeda Castro
+20,Cesar,12,929139,488601,"52,58%",440538,"47,41%",482856,"98,82%",,,,Votos No Marcados,,1066,"0,21%",Iván Cepeda Castro
+20,Cesar,12,929139,488601,"52,58%",440538,"47,41%",482856,"98,82%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,121,"0,02%",Iván Cepeda Castro
+20,Cesar,12,929139,488601,"52,58%",440538,"47,41%",482856,"98,82%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,908,"0,18%",Iván Cepeda Castro
+20,Cesar,12,929139,488601,"52,58%",440538,"47,41%",482856,"98,82%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,173,"0,03%",Iván Cepeda Castro
+20,Cesar,12,929139,488601,"52,58%",440538,"47,41%",482856,"98,82%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,1132,"0,23%",Iván Cepeda Castro
+20,Cesar,12,929139,488601,"52,58%",440538,"47,41%",482856,"98,82%",,,,Votos en Blanco,,7105,"1,47%",Iván Cepeda Castro
+20,Cesar,12,929139,488601,"52,58%",440538,"47,41%",482856,"98,82%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,8174,"1,69%",Iván Cepeda Castro
+20,Cesar,12,929139,488601,"52,58%",440538,"47,41%",482856,"98,82%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,11898,"2,46%",Iván Cepeda Castro
+20,Cesar,12,929139,488601,"52,58%",440538,"47,41%",482856,"98,82%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,223840,"46,35%",Iván Cepeda Castro
+20,Cesar,12,929139,488601,"52,58%",440538,"47,41%",482856,"98,82%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,224457,"46,48%",Iván Cepeda Castro
+20,Cesar,12,929139,488601,"52,58%",440538,"47,41%",482856,"98,82%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,85,"0,01%",Iván Cepeda Castro
+20,Cesar,12,929139,488601,"52,58%",440538,"47,41%",482856,"98,82%",,,,Votos Nulos,,4679,"0,95%",Iván Cepeda Castro
+20,Cesar,12,929139,488601,"52,58%",440538,"47,41%",482856,"98,82%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,4033,"0,83%",Iván Cepeda Castro
+23,Córdoba,13,1394973,711571,"51,00%",683402,"48,99%",705432,"99,13%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,391880,"55,55%",Iván Cepeda Castro
+23,Córdoba,13,1394973,711571,"51,00%",683402,"48,99%",705432,"99,13%",,,,Votos No Marcados,,1971,"0,27%",Iván Cepeda Castro
+23,Córdoba,13,1394973,711571,"51,00%",683402,"48,99%",705432,"99,13%",,,,Votos Nulos,,4168,"0,58%",Iván Cepeda Castro
+23,Córdoba,13,1394973,711571,"51,00%",683402,"48,99%",705432,"99,13%",,,,Votos en Blanco,,9605,"1,36%",Iván Cepeda Castro
+23,Córdoba,13,1394973,711571,"51,00%",683402,"48,99%",705432,"99,13%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,105,"0,01%",Iván Cepeda Castro
+23,Córdoba,13,1394973,711571,"51,00%",683402,"48,99%",705432,"99,13%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,222,"0,03%",Iván Cepeda Castro
+23,Córdoba,13,1394973,711571,"51,00%",683402,"48,99%",705432,"99,13%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,240,"0,03%",Iván Cepeda Castro
+23,Córdoba,13,1394973,711571,"51,00%",683402,"48,99%",705432,"99,13%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,333,"0,04%",Iván Cepeda Castro
+23,Córdoba,13,1394973,711571,"51,00%",683402,"48,99%",705432,"99,13%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,463,"0,06%",Iván Cepeda Castro
+23,Córdoba,13,1394973,711571,"51,00%",683402,"48,99%",705432,"99,13%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,527,"0,07%",Iván Cepeda Castro
+23,Córdoba,13,1394973,711571,"51,00%",683402,"48,99%",705432,"99,13%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,1206,"0,17%",Iván Cepeda Castro
+23,Córdoba,13,1394973,711571,"51,00%",683402,"48,99%",705432,"99,13%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,1596,"0,22%",Iván Cepeda Castro
+23,Córdoba,13,1394973,711571,"51,00%",683402,"48,99%",705432,"99,13%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,2925,"0,41%",Iván Cepeda Castro
+23,Córdoba,13,1394973,711571,"51,00%",683402,"48,99%",705432,"99,13%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,8325,"1,18%",Iván Cepeda Castro
+23,Córdoba,13,1394973,711571,"51,00%",683402,"48,99%",705432,"99,13%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,19401,"2,75%",Iván Cepeda Castro
+23,Córdoba,13,1394973,711571,"51,00%",683402,"48,99%",705432,"99,13%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,268604,"38,07%",Iván Cepeda Castro
+25,Cundinamarca,15,2335305,1625534,"69,60%",709771,"30,39%",1601011,"98,49%",,,,Votos Nulos,,22430,"1,37%",Abelardo De La Espriella Osorio
+25,Cundinamarca,15,2335305,1625534,"69,60%",709771,"30,39%",1601011,"98,49%",,,,Votos No Marcados,,2093,"0,12%",Abelardo De La Espriella Osorio
+25,Cundinamarca,15,2335305,1625534,"69,60%",709771,"30,39%",1601011,"98,49%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,724083,"45,22%",Abelardo De La Espriella Osorio
+25,Cundinamarca,15,2335305,1625534,"69,60%",709771,"30,39%",1601011,"98,49%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,600032,"37,47%",Abelardo De La Espriella Osorio
+25,Cundinamarca,15,2335305,1625534,"69,60%",709771,"30,39%",1601011,"98,49%",,,,Votos en Blanco,,29877,"1,86%",Abelardo De La Espriella Osorio
+25,Cundinamarca,15,2335305,1625534,"69,60%",709771,"30,39%",1601011,"98,49%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,359,"0,02%",Abelardo De La Espriella Osorio
+25,Cundinamarca,15,2335305,1625534,"69,60%",709771,"30,39%",1601011,"98,49%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,686,"0,04%",Abelardo De La Espriella Osorio
+25,Cundinamarca,15,2335305,1625534,"69,60%",709771,"30,39%",1601011,"98,49%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,910,"0,05%",Abelardo De La Espriella Osorio
+25,Cundinamarca,15,2335305,1625534,"69,60%",709771,"30,39%",1601011,"98,49%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,969,"0,06%",Abelardo De La Espriella Osorio
+25,Cundinamarca,15,2335305,1625534,"69,60%",709771,"30,39%",1601011,"98,49%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,1439,"0,08%",Abelardo De La Espriella Osorio
+25,Cundinamarca,15,2335305,1625534,"69,60%",709771,"30,39%",1601011,"98,49%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,2392,"0,14%",Abelardo De La Espriella Osorio
+25,Cundinamarca,15,2335305,1625534,"69,60%",709771,"30,39%",1601011,"98,49%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,2950,"0,18%",Abelardo De La Espriella Osorio
+25,Cundinamarca,15,2335305,1625534,"69,60%",709771,"30,39%",1601011,"98,49%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,15499,"0,96%",Abelardo De La Espriella Osorio
+25,Cundinamarca,15,2335305,1625534,"69,60%",709771,"30,39%",1601011,"98,49%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,26925,"1,68%",Abelardo De La Espriella Osorio
+25,Cundinamarca,15,2335305,1625534,"69,60%",709771,"30,39%",1601011,"98,49%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,71750,"4,48%",Abelardo De La Espriella Osorio
+25,Cundinamarca,15,2335305,1625534,"69,60%",709771,"30,39%",1601011,"98,49%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,123140,"7,69%",Abelardo De La Espriella Osorio
+27,Chocó,17,361794,147256,"40,70%",214538,"59,29%",144225,"97,94%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,5640,"3,91%",Iván Cepeda Castro
+27,Chocó,17,361794,147256,"40,70%",214538,"59,29%",144225,"97,94%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,1203,"0,83%",Iván Cepeda Castro
+27,Chocó,17,361794,147256,"40,70%",214538,"59,29%",144225,"97,94%",,,,Votos No Marcados,,580,"0,39%",Iván Cepeda Castro
+27,Chocó,17,361794,147256,"40,70%",214538,"59,29%",144225,"97,94%",,,,Votos Nulos,,2451,"1,66%",Iván Cepeda Castro
+27,Chocó,17,361794,147256,"40,70%",214538,"59,29%",144225,"97,94%",,,,Votos en Blanco,,2261,"1,56%",Iván Cepeda Castro
+27,Chocó,17,361794,147256,"40,70%",214538,"59,29%",144225,"97,94%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,106,"0,07%",Iván Cepeda Castro
+27,Chocó,17,361794,147256,"40,70%",214538,"59,29%",144225,"97,94%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,107,"0,07%",Iván Cepeda Castro
+27,Chocó,17,361794,147256,"40,70%",214538,"59,29%",144225,"97,94%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,203,"0,14%",Iván Cepeda Castro
+27,Chocó,17,361794,147256,"40,70%",214538,"59,29%",144225,"97,94%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,238,"0,16%",Iván Cepeda Castro
+27,Chocó,17,361794,147256,"40,70%",214538,"59,29%",144225,"97,94%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,22782,"15,79%",Iván Cepeda Castro
+27,Chocó,17,361794,147256,"40,70%",214538,"59,29%",144225,"97,94%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,331,"0,22%",Iván Cepeda Castro
+27,Chocó,17,361794,147256,"40,70%",214538,"59,29%",144225,"97,94%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,343,"0,23%",Iván Cepeda Castro
+27,Chocó,17,361794,147256,"40,70%",214538,"59,29%",144225,"97,94%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,612,"0,42%",Iván Cepeda Castro
+27,Chocó,17,361794,147256,"40,70%",214538,"59,29%",144225,"97,94%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,983,"0,68%",Iván Cepeda Castro
+27,Chocó,17,361794,147256,"40,70%",214538,"59,29%",144225,"97,94%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,109148,"75,67%",Iván Cepeda Castro
+27,Chocó,17,361794,147256,"40,70%",214538,"59,29%",144225,"97,94%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,268,"0,18%",Iván Cepeda Castro
+41,Huila,19,937739,555856,"59,27%",381883,"40,72%",548675,"98,70%",,,,Votos No Marcados,,1242,"0,22%",Abelardo De La Espriella Osorio
+41,Huila,19,937739,555856,"59,27%",381883,"40,72%",548675,"98,70%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,837,"0,15%",Abelardo De La Espriella Osorio
+41,Huila,19,937739,555856,"59,27%",381883,"40,72%",548675,"98,70%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,289,"0,05%",Abelardo De La Espriella Osorio
+41,Huila,19,937739,555856,"59,27%",381883,"40,72%",548675,"98,70%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,460,"0,08%",Abelardo De La Espriella Osorio
+41,Huila,19,937739,555856,"59,27%",381883,"40,72%",548675,"98,70%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,636,"0,11%",Abelardo De La Espriella Osorio
+41,Huila,19,937739,555856,"59,27%",381883,"40,72%",548675,"98,70%",,,,Votos en Blanco,,10003,"1,82%",Abelardo De La Espriella Osorio
+41,Huila,19,937739,555856,"59,27%",381883,"40,72%",548675,"98,70%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,1158,"0,21%",Abelardo De La Espriella Osorio
+41,Huila,19,937739,555856,"59,27%",381883,"40,72%",548675,"98,70%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,3357,"0,61%",Abelardo De La Espriella Osorio
+41,Huila,19,937739,555856,"59,27%",381883,"40,72%",548675,"98,70%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,6779,"1,23%",Abelardo De La Espriella Osorio
+41,Huila,19,937739,555856,"59,27%",381883,"40,72%",548675,"98,70%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,14601,"2,66%",Abelardo De La Espriella Osorio
+41,Huila,19,937739,555856,"59,27%",381883,"40,72%",548675,"98,70%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,35802,"6,52%",Abelardo De La Espriella Osorio
+41,Huila,19,937739,555856,"59,27%",381883,"40,72%",548675,"98,70%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,176721,"32,20%",Abelardo De La Espriella Osorio
+41,Huila,19,937739,555856,"59,27%",381883,"40,72%",548675,"98,70%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,297613,"54,24%",Abelardo De La Espriella Osorio
+41,Huila,19,937739,555856,"59,27%",381883,"40,72%",548675,"98,70%",,,,Votos Nulos,,5939,"1,06%",Abelardo De La Espriella Osorio
+41,Huila,19,937739,555856,"59,27%",381883,"40,72%",548675,"98,70%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,277,"0,05%",Abelardo De La Espriella Osorio
+41,Huila,19,937739,555856,"59,27%",381883,"40,72%",548675,"98,70%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,142,"0,02%",Abelardo De La Espriella Osorio
+44,La Guajira,48,708846,257464,"36,32%",451382,"63,67%",254192,"98,72%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,6212,"2,44%",Iván Cepeda Castro
+44,La Guajira,48,708846,257464,"36,32%",451382,"63,67%",254192,"98,72%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,2946,"1,15%",Iván Cepeda Castro
+44,La Guajira,48,708846,257464,"36,32%",451382,"63,67%",254192,"98,72%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,1547,"0,60%",Iván Cepeda Castro
+44,La Guajira,48,708846,257464,"36,32%",451382,"63,67%",254192,"98,72%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,674,"0,26%",Iván Cepeda Castro
+44,La Guajira,48,708846,257464,"36,32%",451382,"63,67%",254192,"98,72%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,661,"0,26%",Iván Cepeda Castro
+44,La Guajira,48,708846,257464,"36,32%",451382,"63,67%",254192,"98,72%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,300,"0,11%",Iván Cepeda Castro
+44,La Guajira,48,708846,257464,"36,32%",451382,"63,67%",254192,"98,72%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,228,"0,08%",Iván Cepeda Castro
+44,La Guajira,48,708846,257464,"36,32%",451382,"63,67%",254192,"98,72%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,223,"0,08%",Iván Cepeda Castro
+44,La Guajira,48,708846,257464,"36,32%",451382,"63,67%",254192,"98,72%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,190,"0,07%",Iván Cepeda Castro
+44,La Guajira,48,708846,257464,"36,32%",451382,"63,67%",254192,"98,72%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,117,"0,04%",Iván Cepeda Castro
+44,La Guajira,48,708846,257464,"36,32%",451382,"63,67%",254192,"98,72%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,109,"0,04%",Iván Cepeda Castro
+44,La Guajira,48,708846,257464,"36,32%",451382,"63,67%",254192,"98,72%",,,,Votos en Blanco,,3816,"1,50%",Iván Cepeda Castro
+44,La Guajira,48,708846,257464,"36,32%",451382,"63,67%",254192,"98,72%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,96625,"38,01%",Iván Cepeda Castro
+44,La Guajira,48,708846,257464,"36,32%",451382,"63,67%",254192,"98,72%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,140544,"55,29%",Iván Cepeda Castro
+44,La Guajira,48,708846,257464,"36,32%",451382,"63,67%",254192,"98,72%",,,,Votos No Marcados,,738,"0,28%",Iván Cepeda Castro
+44,La Guajira,48,708846,257464,"36,32%",451382,"63,67%",254192,"98,72%",,,,Votos Nulos,,2534,"0,98%",Iván Cepeda Castro
+47,Magdalena,21,1089418,507993,"46,62%",581425,"53,37%",503190,"99,05%",,,,Votos No Marcados,,1091,"0,21%",Iván Cepeda Castro
+47,Magdalena,21,1089418,507993,"46,62%",581425,"53,37%",503190,"99,05%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,18398,"3,65%",Iván Cepeda Castro
+47,Magdalena,21,1089418,507993,"46,62%",581425,"53,37%",503190,"99,05%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,7934,"1,57%",Iván Cepeda Castro
+47,Magdalena,21,1089418,507993,"46,62%",581425,"53,37%",503190,"99,05%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,2679,"0,53%",Iván Cepeda Castro
+47,Magdalena,21,1089418,507993,"46,62%",581425,"53,37%",503190,"99,05%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,2510,"0,49%",Iván Cepeda Castro
+47,Magdalena,21,1089418,507993,"46,62%",581425,"53,37%",503190,"99,05%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,1229,"0,24%",Iván Cepeda Castro
+47,Magdalena,21,1089418,507993,"46,62%",581425,"53,37%",503190,"99,05%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,263014,"52,26%",Iván Cepeda Castro
+47,Magdalena,21,1089418,507993,"46,62%",581425,"53,37%",503190,"99,05%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,917,"0,18%",Iván Cepeda Castro
+47,Magdalena,21,1089418,507993,"46,62%",581425,"53,37%",503190,"99,05%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,420,"0,08%",Iván Cepeda Castro
+47,Magdalena,21,1089418,507993,"46,62%",581425,"53,37%",503190,"99,05%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,238,"0,04%",Iván Cepeda Castro
+47,Magdalena,21,1089418,507993,"46,62%",581425,"53,37%",503190,"99,05%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,213,"0,04%",Iván Cepeda Castro
+47,Magdalena,21,1089418,507993,"46,62%",581425,"53,37%",503190,"99,05%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,121,"0,02%",Iván Cepeda Castro
+47,Magdalena,21,1089418,507993,"46,62%",581425,"53,37%",503190,"99,05%",,,,Votos en Blanco,,7556,"1,50%",Iván Cepeda Castro
+47,Magdalena,21,1089418,507993,"46,62%",581425,"53,37%",503190,"99,05%",,,,Votos Nulos,,3712,"0,73%",Iván Cepeda Castro
+47,Magdalena,21,1089418,507993,"46,62%",581425,"53,37%",503190,"99,05%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,428,"0,08%",Iván Cepeda Castro
+47,Magdalena,21,1089418,507993,"46,62%",581425,"53,37%",503190,"99,05%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,197533,"39,25%",Iván Cepeda Castro
+50,Meta,52,854033,546955,"64,04%",307078,"35,95%",536993,"98,17%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,661,"0,12%",Abelardo De La Espriella Osorio
+50,Meta,52,854033,546955,"64,04%",307078,"35,95%",536993,"98,17%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,174242,"32,44%",Abelardo De La Espriella Osorio
+50,Meta,52,854033,546955,"64,04%",307078,"35,95%",536993,"98,17%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,280090,"52,15%",Abelardo De La Espriella Osorio
+50,Meta,52,854033,546955,"64,04%",307078,"35,95%",536993,"98,17%",,,,Votos No Marcados,,962,"0,17%",Abelardo De La Espriella Osorio
+50,Meta,52,854033,546955,"64,04%",307078,"35,95%",536993,"98,17%",,,,Votos Nulos,,9000,"1,64%",Abelardo De La Espriella Osorio
+50,Meta,52,854033,546955,"64,04%",307078,"35,95%",536993,"98,17%",,,,Votos en Blanco,,9549,"1,77%",Abelardo De La Espriella Osorio
+50,Meta,52,854033,546955,"64,04%",307078,"35,95%",536993,"98,17%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,249,"0,04%",Abelardo De La Espriella Osorio
+50,Meta,52,854033,546955,"64,04%",307078,"35,95%",536993,"98,17%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,312,"0,05%",Abelardo De La Espriella Osorio
+50,Meta,52,854033,546955,"64,04%",307078,"35,95%",536993,"98,17%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,135,"0,02%",Abelardo De La Espriella Osorio
+50,Meta,52,854033,546955,"64,04%",307078,"35,95%",536993,"98,17%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,484,"0,09%",Abelardo De La Espriella Osorio
+50,Meta,52,854033,546955,"64,04%",307078,"35,95%",536993,"98,17%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,841,"0,15%",Abelardo De La Espriella Osorio
+50,Meta,52,854033,546955,"64,04%",307078,"35,95%",536993,"98,17%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,3236,"0,60%",Abelardo De La Espriella Osorio
+50,Meta,52,854033,546955,"64,04%",307078,"35,95%",536993,"98,17%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,12364,"2,30%",Abelardo De La Espriella Osorio
+50,Meta,52,854033,546955,"64,04%",307078,"35,95%",536993,"98,17%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,17768,"3,30%",Abelardo De La Espriella Osorio
+50,Meta,52,854033,546955,"64,04%",307078,"35,95%",536993,"98,17%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,36706,"6,83%",Abelardo De La Espriella Osorio
+50,Meta,52,854033,546955,"64,04%",307078,"35,95%",536993,"98,17%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,356,"0,06%",Abelardo De La Espriella Osorio
+52,Nariño,23,1225565,701088,"57,20%",524477,"42,79%",689794,"98,38%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,1403,"0,20%",Iván Cepeda Castro
+52,Nariño,23,1225565,701088,"57,20%",524477,"42,79%",689794,"98,38%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,148120,"21,47%",Iván Cepeda Castro
+52,Nariño,23,1225565,701088,"57,20%",524477,"42,79%",689794,"98,38%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,31353,"4,54%",Iván Cepeda Castro
+52,Nariño,23,1225565,701088,"57,20%",524477,"42,79%",689794,"98,38%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,13039,"1,89%",Iván Cepeda Castro
+52,Nariño,23,1225565,701088,"57,20%",524477,"42,79%",689794,"98,38%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,3918,"0,56%",Iván Cepeda Castro
+52,Nariño,23,1225565,701088,"57,20%",524477,"42,79%",689794,"98,38%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,3526,"0,51%",Iván Cepeda Castro
+52,Nariño,23,1225565,701088,"57,20%",524477,"42,79%",689794,"98,38%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,863,"0,12%",Iván Cepeda Castro
+52,Nariño,23,1225565,701088,"57,20%",524477,"42,79%",689794,"98,38%",,,,Votos Nulos,,8986,"1,28%",Iván Cepeda Castro
+52,Nariño,23,1225565,701088,"57,20%",524477,"42,79%",689794,"98,38%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,375,"0,05%",Iván Cepeda Castro
+52,Nariño,23,1225565,701088,"57,20%",524477,"42,79%",689794,"98,38%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,327,"0,04%",Iván Cepeda Castro
+52,Nariño,23,1225565,701088,"57,20%",524477,"42,79%",689794,"98,38%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,303,"0,04%",Iván Cepeda Castro
+52,Nariño,23,1225565,701088,"57,20%",524477,"42,79%",689794,"98,38%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,209,"0,03%",Iván Cepeda Castro
+52,Nariño,23,1225565,701088,"57,20%",524477,"42,79%",689794,"98,38%",,,,Votos en Blanco,,12887,"1,86%",Iván Cepeda Castro
+52,Nariño,23,1225565,701088,"57,20%",524477,"42,79%",689794,"98,38%",,,,Votos No Marcados,,2308,"0,32%",Iván Cepeda Castro
+52,Nariño,23,1225565,701088,"57,20%",524477,"42,79%",689794,"98,38%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,626,"0,09%",Iván Cepeda Castro
+52,Nariño,23,1225565,701088,"57,20%",524477,"42,79%",689794,"98,38%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,472845,"68,54%",Iván Cepeda Castro
+54,Norte De Santander,25,1369050,741716,"54,17%",627334,"45,82%",735200,"99,12%",,,,Votos No Marcados,,1090,"0,14%",Abelardo De La Espriella Osorio
+54,Norte De Santander,25,1369050,741716,"54,17%",627334,"45,82%",735200,"99,12%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,519161,"70,61%",Abelardo De La Espriella Osorio
+54,Norte De Santander,25,1369050,741716,"54,17%",627334,"45,82%",735200,"99,12%",,,,Votos Nulos,,5426,"0,73%",Abelardo De La Espriella Osorio
+54,Norte De Santander,25,1369050,741716,"54,17%",627334,"45,82%",735200,"99,12%",,,,Votos en Blanco,,8697,"1,18%",Abelardo De La Espriella Osorio
+54,Norte De Santander,25,1369050,741716,"54,17%",627334,"45,82%",735200,"99,12%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,146,"0,01%",Abelardo De La Espriella Osorio
+54,Norte De Santander,25,1369050,741716,"54,17%",627334,"45,82%",735200,"99,12%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,247,"0,03%",Abelardo De La Espriella Osorio
+54,Norte De Santander,25,1369050,741716,"54,17%",627334,"45,82%",735200,"99,12%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,335,"0,04%",Abelardo De La Espriella Osorio
+54,Norte De Santander,25,1369050,741716,"54,17%",627334,"45,82%",735200,"99,12%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,401,"0,05%",Abelardo De La Espriella Osorio
+54,Norte De Santander,25,1369050,741716,"54,17%",627334,"45,82%",735200,"99,12%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,128091,"17,42%",Abelardo De La Espriella Osorio
+54,Norte De Santander,25,1369050,741716,"54,17%",627334,"45,82%",735200,"99,12%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,758,"0,10%",Abelardo De La Espriella Osorio
+54,Norte De Santander,25,1369050,741716,"54,17%",627334,"45,82%",735200,"99,12%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,953,"0,12%",Abelardo De La Espriella Osorio
+54,Norte De Santander,25,1369050,741716,"54,17%",627334,"45,82%",735200,"99,12%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,2398,"0,32%",Abelardo De La Espriella Osorio
+54,Norte De Santander,25,1369050,741716,"54,17%",627334,"45,82%",735200,"99,12%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,11417,"1,55%",Abelardo De La Espriella Osorio
+54,Norte De Santander,25,1369050,741716,"54,17%",627334,"45,82%",735200,"99,12%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,28757,"3,91%",Abelardo De La Espriella Osorio
+54,Norte De Santander,25,1369050,741716,"54,17%",627334,"45,82%",735200,"99,12%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,33319,"4,53%",Abelardo De La Espriella Osorio
+54,Norte De Santander,25,1369050,741716,"54,17%",627334,"45,82%",735200,"99,12%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,520,"0,07%",Abelardo De La Espriella Osorio
+63,Quindío,26,504934,298948,"59,20%",205986,"40,79%",293554,"98,19%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,27539,"9,38%",Abelardo De La Espriella Osorio
+63,Quindío,26,504934,298948,"59,20%",205986,"40,79%",293554,"98,19%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,15663,"5,33%",Abelardo De La Espriella Osorio
+63,Quindío,26,504934,298948,"59,20%",205986,"40,79%",293554,"98,19%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,3642,"1,24%",Abelardo De La Espriella Osorio
+63,Quindío,26,504934,298948,"59,20%",205986,"40,79%",293554,"98,19%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,2369,"0,80%",Abelardo De La Espriella Osorio
+63,Quindío,26,504934,298948,"59,20%",205986,"40,79%",293554,"98,19%",,,,Votos No Marcados,,666,"0,22%",Abelardo De La Espriella Osorio
+63,Quindío,26,504934,298948,"59,20%",205986,"40,79%",293554,"98,19%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,535,"0,18%",Abelardo De La Espriella Osorio
+63,Quindío,26,504934,298948,"59,20%",205986,"40,79%",293554,"98,19%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,219,"0,07%",Abelardo De La Espriella Osorio
+63,Quindío,26,504934,298948,"59,20%",205986,"40,79%",293554,"98,19%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,261,"0,08%",Abelardo De La Espriella Osorio
+63,Quindío,26,504934,298948,"59,20%",205986,"40,79%",293554,"98,19%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,94337,"32,13%",Abelardo De La Espriella Osorio
+63,Quindío,26,504934,298948,"59,20%",205986,"40,79%",293554,"98,19%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,188,"0,06%",Abelardo De La Espriella Osorio
+63,Quindío,26,504934,298948,"59,20%",205986,"40,79%",293554,"98,19%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,107,"0,03%",Abelardo De La Espriella Osorio
+63,Quindío,26,504934,298948,"59,20%",205986,"40,79%",293554,"98,19%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,67,"0,02%",Abelardo De La Espriella Osorio
+63,Quindío,26,504934,298948,"59,20%",205986,"40,79%",293554,"98,19%",,,,Votos en Blanco,,5601,"1,90%",Abelardo De La Espriella Osorio
+63,Quindío,26,504934,298948,"59,20%",205986,"40,79%",293554,"98,19%",,,,Votos Nulos,,4728,"1,58%",Abelardo De La Espriella Osorio
+63,Quindío,26,504934,298948,"59,20%",205986,"40,79%",293554,"98,19%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,440,"0,14%",Abelardo De La Espriella Osorio
+63,Quindío,26,504934,298948,"59,20%",205986,"40,79%",293554,"98,19%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,142586,"48,57%",Abelardo De La Espriella Osorio
+66,Risaralda,24,878829,515679,"58,67%",363150,"41,32%",505941,"98,11%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,26474,"5,23%",Abelardo De La Espriella Osorio
+66,Risaralda,24,878829,515679,"58,67%",363150,"41,32%",505941,"98,11%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,182268,"36,02%",Abelardo De La Espriella Osorio
+66,Risaralda,24,878829,515679,"58,67%",363150,"41,32%",505941,"98,11%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,44561,"8,80%",Abelardo De La Espriella Osorio
+66,Risaralda,24,878829,515679,"58,67%",363150,"41,32%",505941,"98,11%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,6944,"1,37%",Abelardo De La Espriella Osorio
+66,Risaralda,24,878829,515679,"58,67%",363150,"41,32%",505941,"98,11%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,5041,"0,99%",Abelardo De La Espriella Osorio
+66,Risaralda,24,878829,515679,"58,67%",363150,"41,32%",505941,"98,11%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,1389,"0,27%",Abelardo De La Espriella Osorio
+66,Risaralda,24,878829,515679,"58,67%",363150,"41,32%",505941,"98,11%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,540,"0,10%",Abelardo De La Espriella Osorio
+66,Risaralda,24,878829,515679,"58,67%",363150,"41,32%",505941,"98,11%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,405,"0,08%",Abelardo De La Espriella Osorio
+66,Risaralda,24,878829,515679,"58,67%",363150,"41,32%",505941,"98,11%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,355,"0,07%",Abelardo De La Espriella Osorio
+66,Risaralda,24,878829,515679,"58,67%",363150,"41,32%",505941,"98,11%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,268,"0,05%",Abelardo De La Espriella Osorio
+66,Risaralda,24,878829,515679,"58,67%",363150,"41,32%",505941,"98,11%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,130,"0,02%",Abelardo De La Espriella Osorio
+66,Risaralda,24,878829,515679,"58,67%",363150,"41,32%",505941,"98,11%",,,,Votos en Blanco,,10457,"2,06%",Abelardo De La Espriella Osorio
+66,Risaralda,24,878829,515679,"58,67%",363150,"41,32%",505941,"98,11%",,,,Votos Nulos,,8216,"1,59%",Abelardo De La Espriella Osorio
+66,Risaralda,24,878829,515679,"58,67%",363150,"41,32%",505941,"98,11%",,,,Votos No Marcados,,1522,"0,29%",Abelardo De La Espriella Osorio
+66,Risaralda,24,878829,515679,"58,67%",363150,"41,32%",505941,"98,11%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,226277,"44,72%",Abelardo De La Espriella Osorio
+66,Risaralda,24,878829,515679,"58,67%",363150,"41,32%",505941,"98,11%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,832,"0,16%",Abelardo De La Espriella Osorio
+68,Santander,27,1861932,1210680,"65,02%",651252,"34,97%",1199031,"99,03%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,684563,"57,09%",Abelardo De La Espriella Osorio
+68,Santander,27,1861932,1210680,"65,02%",651252,"34,97%",1199031,"99,03%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,343998,"28,68%",Abelardo De La Espriella Osorio
+68,Santander,27,1861932,1210680,"65,02%",651252,"34,97%",1199031,"99,03%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,453,"0,03%",Abelardo De La Espriella Osorio
+68,Santander,27,1861932,1210680,"65,02%",651252,"34,97%",1199031,"99,03%",,,,Votos No Marcados,,1549,"0,12%",Abelardo De La Espriella Osorio
+68,Santander,27,1861932,1210680,"65,02%",651252,"34,97%",1199031,"99,03%",,,,Votos Nulos,,10100,"0,83%",Abelardo De La Espriella Osorio
+68,Santander,27,1861932,1210680,"65,02%",651252,"34,97%",1199031,"99,03%",,,,Votos en Blanco,,17988,"1,50%",Abelardo De La Espriella Osorio
+68,Santander,27,1861932,1210680,"65,02%",651252,"34,97%",1199031,"99,03%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,213,"0,01%",Abelardo De La Espriella Osorio
+68,Santander,27,1861932,1210680,"65,02%",651252,"34,97%",1199031,"99,03%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,503,"0,04%",Abelardo De La Espriella Osorio
+68,Santander,27,1861932,1210680,"65,02%",651252,"34,97%",1199031,"99,03%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,808,"0,06%",Abelardo De La Espriella Osorio
+68,Santander,27,1861932,1210680,"65,02%",651252,"34,97%",1199031,"99,03%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,510,"0,04%",Abelardo De La Espriella Osorio
+68,Santander,27,1861932,1210680,"65,02%",651252,"34,97%",1199031,"99,03%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,1510,"0,12%",Abelardo De La Espriella Osorio
+68,Santander,27,1861932,1210680,"65,02%",651252,"34,97%",1199031,"99,03%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,6462,"0,53%",Abelardo De La Espriella Osorio
+68,Santander,27,1861932,1210680,"65,02%",651252,"34,97%",1199031,"99,03%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,16760,"1,39%",Abelardo De La Espriella Osorio
+68,Santander,27,1861932,1210680,"65,02%",651252,"34,97%",1199031,"99,03%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,47252,"3,94%",Abelardo De La Espriella Osorio
+68,Santander,27,1861932,1210680,"65,02%",651252,"34,97%",1199031,"99,03%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,76706,"6,39%",Abelardo De La Espriella Osorio
+68,Santander,27,1861932,1210680,"65,02%",651252,"34,97%",1199031,"99,03%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,1305,"0,10%",Abelardo De La Espriella Osorio
+70,Sucre,28,761233,404305,"53,11%",356928,"46,88%",400478,"99,05%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,150,"0,03%",Iván Cepeda Castro
+70,Sucre,28,761233,404305,"53,11%",356928,"46,88%",400478,"99,05%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,152,"0,03%",Iván Cepeda Castro
+70,Sucre,28,761233,404305,"53,11%",356928,"46,88%",400478,"99,05%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,72,"0,01%",Iván Cepeda Castro
+70,Sucre,28,761233,404305,"53,11%",356928,"46,88%",400478,"99,05%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,388,"0,09%",Iván Cepeda Castro
+70,Sucre,28,761233,404305,"53,11%",356928,"46,88%",400478,"99,05%",,,,Votos Nulos,,2682,"0,66%",Iván Cepeda Castro
+70,Sucre,28,761233,404305,"53,11%",356928,"46,88%",400478,"99,05%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,261,"0,06%",Iván Cepeda Castro
+70,Sucre,28,761233,404305,"53,11%",356928,"46,88%",400478,"99,05%",,,,Votos en Blanco,,5033,"1,25%",Iván Cepeda Castro
+70,Sucre,28,761233,404305,"53,11%",356928,"46,88%",400478,"99,05%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,366,"0,09%",Iván Cepeda Castro
+70,Sucre,28,761233,404305,"53,11%",356928,"46,88%",400478,"99,05%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,14294,"3,56%",Iván Cepeda Castro
+70,Sucre,28,761233,404305,"53,11%",356928,"46,88%",400478,"99,05%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,569,"0,14%",Iván Cepeda Castro
+70,Sucre,28,761233,404305,"53,11%",356928,"46,88%",400478,"99,05%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,856,"0,21%",Iván Cepeda Castro
+70,Sucre,28,761233,404305,"53,11%",356928,"46,88%",400478,"99,05%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,1642,"0,41%",Iván Cepeda Castro
+70,Sucre,28,761233,404305,"53,11%",356928,"46,88%",400478,"99,05%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,4355,"1,08%",Iván Cepeda Castro
+70,Sucre,28,761233,404305,"53,11%",356928,"46,88%",400478,"99,05%",,,,Votos No Marcados,,1145,"0,28%",Iván Cepeda Castro
+70,Sucre,28,761233,404305,"53,11%",356928,"46,88%",400478,"99,05%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,145696,"36,38%",Iván Cepeda Castro
+70,Sucre,28,761233,404305,"53,11%",356928,"46,88%",400478,"99,05%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,226644,"56,59%",Iván Cepeda Castro
+73,Tolima,29,1170701,683249,"58,36%",487452,"41,63%",672211,"98,38%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,20298,"3,01%",Abelardo De La Espriella Osorio
+73,Tolima,29,1170701,683249,"58,36%",487452,"41,63%",672211,"98,38%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,8269,"1,23%",Abelardo De La Espriella Osorio
+73,Tolima,29,1170701,683249,"58,36%",487452,"41,63%",672211,"98,38%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,4880,"0,72%",Abelardo De La Espriella Osorio
+73,Tolima,29,1170701,683249,"58,36%",487452,"41,63%",672211,"98,38%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,1475,"0,21%",Abelardo De La Espriella Osorio
+73,Tolima,29,1170701,683249,"58,36%",487452,"41,63%",672211,"98,38%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,70911,"10,54%",Abelardo De La Espriella Osorio
+73,Tolima,29,1170701,683249,"58,36%",487452,"41,63%",672211,"98,38%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,760,"0,11%",Abelardo De La Espriella Osorio
+73,Tolima,29,1170701,683249,"58,36%",487452,"41,63%",672211,"98,38%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,1310,"0,19%",Abelardo De La Espriella Osorio
+73,Tolima,29,1170701,683249,"58,36%",487452,"41,63%",672211,"98,38%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,458,"0,06%",Abelardo De La Espriella Osorio
+73,Tolima,29,1170701,683249,"58,36%",487452,"41,63%",672211,"98,38%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,370,"0,05%",Abelardo De La Espriella Osorio
+73,Tolima,29,1170701,683249,"58,36%",487452,"41,63%",672211,"98,38%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,190,"0,02%",Abelardo De La Espriella Osorio
+73,Tolima,29,1170701,683249,"58,36%",487452,"41,63%",672211,"98,38%",,,,Votos en Blanco,,11758,"1,74%",Abelardo De La Espriella Osorio
+73,Tolima,29,1170701,683249,"58,36%",487452,"41,63%",672211,"98,38%",,,,Votos Nulos,,9281,"1,35%",Abelardo De La Espriella Osorio
+73,Tolima,29,1170701,683249,"58,36%",487452,"41,63%",672211,"98,38%",,,,Votos No Marcados,,1757,"0,25%",Abelardo De La Espriella Osorio
+73,Tolima,29,1170701,683249,"58,36%",487452,"41,63%",672211,"98,38%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,235730,"35,06%",Abelardo De La Espriella Osorio
+73,Tolima,29,1170701,683249,"58,36%",487452,"41,63%",672211,"98,38%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,621,"0,09%",Abelardo De La Espriella Osorio
+73,Tolima,29,1170701,683249,"58,36%",487452,"41,63%",672211,"98,38%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,315181,"46,88%",Abelardo De La Espriella Osorio
+76,Valle Del Cauca,31,3793190,2133237,"56,23%",1659953,"43,76%",2106201,"98,73%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,118541,"5,62%",Iván Cepeda Castro
+76,Valle Del Cauca,31,3793190,2133237,"56,23%",1659953,"43,76%",2106201,"98,73%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,1119914,"53,17%",Iván Cepeda Castro
+76,Valle Del Cauca,31,3793190,2133237,"56,23%",1659953,"43,76%",2106201,"98,73%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,77283,"3,66%",Iván Cepeda Castro
+76,Valle Del Cauca,31,3793190,2133237,"56,23%",1659953,"43,76%",2106201,"98,73%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,15406,"0,73%",Iván Cepeda Castro
+76,Valle Del Cauca,31,3793190,2133237,"56,23%",1659953,"43,76%",2106201,"98,73%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,12664,"0,60%",Iván Cepeda Castro
+76,Valle Del Cauca,31,3793190,2133237,"56,23%",1659953,"43,76%",2106201,"98,73%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,3227,"0,15%",Iván Cepeda Castro
+76,Valle Del Cauca,31,3793190,2133237,"56,23%",1659953,"43,76%",2106201,"98,73%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,2085,"0,09%",Iván Cepeda Castro
+76,Valle Del Cauca,31,3793190,2133237,"56,23%",1659953,"43,76%",2106201,"98,73%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,1734,"0,08%",Iván Cepeda Castro
+76,Valle Del Cauca,31,3793190,2133237,"56,23%",1659953,"43,76%",2106201,"98,73%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,1560,"0,07%",Iván Cepeda Castro
+76,Valle Del Cauca,31,3793190,2133237,"56,23%",1659953,"43,76%",2106201,"98,73%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,1522,"0,07%",Iván Cepeda Castro
+76,Valle Del Cauca,31,3793190,2133237,"56,23%",1659953,"43,76%",2106201,"98,73%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,825,"0,03%",Iván Cepeda Castro
+76,Valle Del Cauca,31,3793190,2133237,"56,23%",1659953,"43,76%",2106201,"98,73%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,534,"0,02%",Iván Cepeda Castro
+76,Valle Del Cauca,31,3793190,2133237,"56,23%",1659953,"43,76%",2106201,"98,73%",,,,Votos en Blanco,,39997,"1,89%",Iván Cepeda Castro
+76,Valle Del Cauca,31,3793190,2133237,"56,23%",1659953,"43,76%",2106201,"98,73%",,,,Votos Nulos,,23275,"1,09%",Iván Cepeda Castro
+76,Valle Del Cauca,31,3793190,2133237,"56,23%",1659953,"43,76%",2106201,"98,73%",,,,Votos No Marcados,,3761,"0,17%",Iván Cepeda Castro
+76,Valle Del Cauca,31,3793190,2133237,"56,23%",1659953,"43,76%",2106201,"98,73%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,710909,"33,75%",Iván Cepeda Castro
+81,Arauca,40,220805,100729,"45,61%",120076,"54,38%",98687,"97,97%",,,,Votos No Marcados,,382,"0,37%",Abelardo De La Espriella Osorio
+81,Arauca,40,220805,100729,"45,61%",120076,"54,38%",98687,"97,97%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,5889,"5,96%",Abelardo De La Espriella Osorio
+81,Arauca,40,220805,100729,"45,61%",120076,"54,38%",98687,"97,97%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,2313,"2,34%",Abelardo De La Espriella Osorio
+81,Arauca,40,220805,100729,"45,61%",120076,"54,38%",98687,"97,97%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,1890,"1,91%",Abelardo De La Espriella Osorio
+81,Arauca,40,220805,100729,"45,61%",120076,"54,38%",98687,"97,97%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,466,"0,47%",Abelardo De La Espriella Osorio
+81,Arauca,40,220805,100729,"45,61%",120076,"54,38%",98687,"97,97%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,238,"0,24%",Abelardo De La Espriella Osorio
+81,Arauca,40,220805,100729,"45,61%",120076,"54,38%",98687,"97,97%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,222,"0,22%",Abelardo De La Espriella Osorio
+81,Arauca,40,220805,100729,"45,61%",120076,"54,38%",98687,"97,97%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,116,"0,11%",Abelardo De La Espriella Osorio
+81,Arauca,40,220805,100729,"45,61%",120076,"54,38%",98687,"97,97%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,100,"0,10%",Abelardo De La Espriella Osorio
+81,Arauca,40,220805,100729,"45,61%",120076,"54,38%",98687,"97,97%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,70,"0,07%",Abelardo De La Espriella Osorio
+81,Arauca,40,220805,100729,"45,61%",120076,"54,38%",98687,"97,97%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,69,"0,06%",Abelardo De La Espriella Osorio
+81,Arauca,40,220805,100729,"45,61%",120076,"54,38%",98687,"97,97%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,25,"0,02%",Abelardo De La Espriella Osorio
+81,Arauca,40,220805,100729,"45,61%",120076,"54,38%",98687,"97,97%",,,,Votos en Blanco,,2579,"2,61%",Abelardo De La Espriella Osorio
+81,Arauca,40,220805,100729,"45,61%",120076,"54,38%",98687,"97,97%",,,,Votos Nulos,,1660,"1,64%",Abelardo De La Espriella Osorio
+81,Arauca,40,220805,100729,"45,61%",120076,"54,38%",98687,"97,97%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,34097,"34,55%",Abelardo De La Espriella Osorio
+81,Arauca,40,220805,100729,"45,61%",120076,"54,38%",98687,"97,97%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,50613,"51,28%",Abelardo De La Espriella Osorio
+85,Casanare,46,328773,222503,"67,67%",106270,"32,32%",218942,"98,39%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,134114,"61,25%",Abelardo De La Espriella Osorio
+85,Casanare,46,328773,222503,"67,67%",106270,"32,32%",218942,"98,39%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,205,"0,09%",Abelardo De La Espriella Osorio
+85,Casanare,46,328773,222503,"67,67%",106270,"32,32%",218942,"98,39%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,54202,"24,75%",Abelardo De La Espriella Osorio
+85,Casanare,46,328773,222503,"67,67%",106270,"32,32%",218942,"98,39%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,14702,"6,71%",Abelardo De La Espriella Osorio
+85,Casanare,46,328773,222503,"67,67%",106270,"32,32%",218942,"98,39%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,6028,"2,75%",Abelardo De La Espriella Osorio
+85,Casanare,46,328773,222503,"67,67%",106270,"32,32%",218942,"98,39%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,3642,"1,66%",Abelardo De La Espriella Osorio
+85,Casanare,46,328773,222503,"67,67%",106270,"32,32%",218942,"98,39%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,1076,"0,49%",Abelardo De La Espriella Osorio
+85,Casanare,46,328773,222503,"67,67%",106270,"32,32%",218942,"98,39%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,333,"0,15%",Abelardo De La Espriella Osorio
+85,Casanare,46,328773,222503,"67,67%",106270,"32,32%",218942,"98,39%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,288,"0,13%",Abelardo De La Espriella Osorio
+85,Casanare,46,328773,222503,"67,67%",106270,"32,32%",218942,"98,39%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,196,"0,08%",Abelardo De La Espriella Osorio
+85,Casanare,46,328773,222503,"67,67%",106270,"32,32%",218942,"98,39%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,97,"0,04%",Abelardo De La Espriella Osorio
+85,Casanare,46,328773,222503,"67,67%",106270,"32,32%",218942,"98,39%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,87,"0,03%",Abelardo De La Espriella Osorio
+85,Casanare,46,328773,222503,"67,67%",106270,"32,32%",218942,"98,39%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,67,"0,03%",Abelardo De La Espriella Osorio
+85,Casanare,46,328773,222503,"67,67%",106270,"32,32%",218942,"98,39%",,,,Votos en Blanco,,3905,"1,78%",Abelardo De La Espriella Osorio
+85,Casanare,46,328773,222503,"67,67%",106270,"32,32%",218942,"98,39%",,,,Votos Nulos,,3063,"1,37%",Abelardo De La Espriella Osorio
+85,Casanare,46,328773,222503,"67,67%",106270,"32,32%",218942,"98,39%",,,,Votos No Marcados,,498,"0,22%",Abelardo De La Espriella Osorio
+86,Putumayo,64,263450,134494,"51,05%",128956,"48,94%",132301,"98,36%",,,,Votos No Marcados,,491,"0,36%",Iván Cepeda Castro
+86,Putumayo,64,263450,134494,"51,05%",128956,"48,94%",132301,"98,36%",,,,Votos Nulos,,1702,"1,26%",Iván Cepeda Castro
+86,Putumayo,64,263450,134494,"51,05%",128956,"48,94%",132301,"98,36%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,25087,"18,96%",Iván Cepeda Castro
+86,Putumayo,64,263450,134494,"51,05%",128956,"48,94%",132301,"98,36%",,,,Votos en Blanco,,2937,"2,21%",Iván Cepeda Castro
+86,Putumayo,64,263450,134494,"51,05%",128956,"48,94%",132301,"98,36%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,94416,"71,36%",Iván Cepeda Castro
+86,Putumayo,64,263450,134494,"51,05%",128956,"48,94%",132301,"98,36%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,50,"0,03%",Iván Cepeda Castro
+86,Putumayo,64,263450,134494,"51,05%",128956,"48,94%",132301,"98,36%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,57,"0,04%",Iván Cepeda Castro
+86,Putumayo,64,263450,134494,"51,05%",128956,"48,94%",132301,"98,36%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,66,"0,04%",Iván Cepeda Castro
+86,Putumayo,64,263450,134494,"51,05%",128956,"48,94%",132301,"98,36%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,170,"0,12%",Iván Cepeda Castro
+86,Putumayo,64,263450,134494,"51,05%",128956,"48,94%",132301,"98,36%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,86,"0,06%",Iván Cepeda Castro
+86,Putumayo,64,263450,134494,"51,05%",128956,"48,94%",132301,"98,36%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,386,"0,29%",Iván Cepeda Castro
+86,Putumayo,64,263450,134494,"51,05%",128956,"48,94%",132301,"98,36%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,582,"0,43%",Iván Cepeda Castro
+86,Putumayo,64,263450,134494,"51,05%",128956,"48,94%",132301,"98,36%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,1697,"1,28%",Iván Cepeda Castro
+86,Putumayo,64,263450,134494,"51,05%",128956,"48,94%",132301,"98,36%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,2131,"1,61%",Iván Cepeda Castro
+86,Putumayo,64,263450,134494,"51,05%",128956,"48,94%",132301,"98,36%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,4414,"3,33%",Iván Cepeda Castro
+86,Putumayo,64,263450,134494,"51,05%",128956,"48,94%",132301,"98,36%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,222,"0,16%",Iván Cepeda Castro
+88,"Archipiélago De San Andrés, Providencia Y Santa Catalina",56,53790,18117,"33,68%",35673,"66,31%",18000,"99,35%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,31,"0,17%",Iván Cepeda Castro
+88,"Archipiélago De San Andrés, Providencia Y Santa Catalina",56,53790,18117,"33,68%",35673,"66,31%",18000,"99,35%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,826,"4,58%",Iván Cepeda Castro
+88,"Archipiélago De San Andrés, Providencia Y Santa Catalina",56,53790,18117,"33,68%",35673,"66,31%",18000,"99,35%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,535,"2,97%",Iván Cepeda Castro
+88,"Archipiélago De San Andrés, Providencia Y Santa Catalina",56,53790,18117,"33,68%",35673,"66,31%",18000,"99,35%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,70,"0,38%",Iván Cepeda Castro
+88,"Archipiélago De San Andrés, Providencia Y Santa Catalina",56,53790,18117,"33,68%",35673,"66,31%",18000,"99,35%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,52,"0,28%",Iván Cepeda Castro
+88,"Archipiélago De San Andrés, Providencia Y Santa Catalina",56,53790,18117,"33,68%",35673,"66,31%",18000,"99,35%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,23,"0,12%",Iván Cepeda Castro
+88,"Archipiélago De San Andrés, Providencia Y Santa Catalina",56,53790,18117,"33,68%",35673,"66,31%",18000,"99,35%",,,,Votos en Blanco,,669,"3,71%",Iván Cepeda Castro
+88,"Archipiélago De San Andrés, Providencia Y Santa Catalina",56,53790,18117,"33,68%",35673,"66,31%",18000,"99,35%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,18,"0,10%",Iván Cepeda Castro
+88,"Archipiélago De San Andrés, Providencia Y Santa Catalina",56,53790,18117,"33,68%",35673,"66,31%",18000,"99,35%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,12,"0,06%",Iván Cepeda Castro
+88,"Archipiélago De San Andrés, Providencia Y Santa Catalina",56,53790,18117,"33,68%",35673,"66,31%",18000,"99,35%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,11,"0,06%",Iván Cepeda Castro
+88,"Archipiélago De San Andrés, Providencia Y Santa Catalina",56,53790,18117,"33,68%",35673,"66,31%",18000,"99,35%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,2,"0,01%",Iván Cepeda Castro
+88,"Archipiélago De San Andrés, Providencia Y Santa Catalina",56,53790,18117,"33,68%",35673,"66,31%",18000,"99,35%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,7793,"43,29%",Iván Cepeda Castro
+88,"Archipiélago De San Andrés, Providencia Y Santa Catalina",56,53790,18117,"33,68%",35673,"66,31%",18000,"99,35%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,22,"0,12%",Iván Cepeda Castro
+88,"Archipiélago De San Andrés, Providencia Y Santa Catalina",56,53790,18117,"33,68%",35673,"66,31%",18000,"99,35%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,7936,"44,08%",Iván Cepeda Castro
+88,"Archipiélago De San Andrés, Providencia Y Santa Catalina",56,53790,18117,"33,68%",35673,"66,31%",18000,"99,35%",,,,Votos No Marcados,,31,"0,17%",Iván Cepeda Castro
+88,"Archipiélago De San Andrés, Providencia Y Santa Catalina",56,53790,18117,"33,68%",35673,"66,31%",18000,"99,35%",,,,Votos Nulos,,86,"0,47%",Iván Cepeda Castro
+91,Amazonas,60,57274,25557,"44,62%",31717,"55,37%",25227,"98,70%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,13954,"55,31%",Iván Cepeda Castro
+91,Amazonas,60,57274,25557,"44,62%",31717,"55,37%",25227,"98,70%",,,,Votos Nulos,,229,"0,89%",Iván Cepeda Castro
+91,Amazonas,60,57274,25557,"44,62%",31717,"55,37%",25227,"98,70%",,,,Votos en Blanco,,479,"1,89%",Iván Cepeda Castro
+91,Amazonas,60,57274,25557,"44,62%",31717,"55,37%",25227,"98,70%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,12,"0,04%",Iván Cepeda Castro
+91,Amazonas,60,57274,25557,"44,62%",31717,"55,37%",25227,"98,70%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,27,"0,10%",Iván Cepeda Castro
+91,Amazonas,60,57274,25557,"44,62%",31717,"55,37%",25227,"98,70%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,27,"0,10%",Iván Cepeda Castro
+91,Amazonas,60,57274,25557,"44,62%",31717,"55,37%",25227,"98,70%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,7887,"31,26%",Iván Cepeda Castro
+91,Amazonas,60,57274,25557,"44,62%",31717,"55,37%",25227,"98,70%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,35,"0,13%",Iván Cepeda Castro
+91,Amazonas,60,57274,25557,"44,62%",31717,"55,37%",25227,"98,70%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,53,"0,21%",Iván Cepeda Castro
+91,Amazonas,60,57274,25557,"44,62%",31717,"55,37%",25227,"98,70%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,66,"0,26%",Iván Cepeda Castro
+91,Amazonas,60,57274,25557,"44,62%",31717,"55,37%",25227,"98,70%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,218,"0,86%",Iván Cepeda Castro
+91,Amazonas,60,57274,25557,"44,62%",31717,"55,37%",25227,"98,70%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,341,"1,35%",Iván Cepeda Castro
+91,Amazonas,60,57274,25557,"44,62%",31717,"55,37%",25227,"98,70%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,494,"1,95%",Iván Cepeda Castro
+91,Amazonas,60,57274,25557,"44,62%",31717,"55,37%",25227,"98,70%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,1596,"6,32%",Iván Cepeda Castro
+91,Amazonas,60,57274,25557,"44,62%",31717,"55,37%",25227,"98,70%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,38,"0,15%",Iván Cepeda Castro
+91,Amazonas,60,57274,25557,"44,62%",31717,"55,37%",25227,"98,70%",,,,Votos No Marcados,,101,"0,39%",Iván Cepeda Castro
+94,Guainía,50,36900,12134,"32,88%",24766,"67,11%",12009,"98,96%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,6778,"56,44%",Iván Cepeda Castro
+94,Guainía,50,36900,12134,"32,88%",24766,"67,11%",12009,"98,96%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,10,"0,08%",Iván Cepeda Castro
+94,Guainía,50,36900,12134,"32,88%",24766,"67,11%",12009,"98,96%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,3722,"30,99%",Iván Cepeda Castro
+94,Guainía,50,36900,12134,"32,88%",24766,"67,11%",12009,"98,96%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,688,"5,72%",Iván Cepeda Castro
+94,Guainía,50,36900,12134,"32,88%",24766,"67,11%",12009,"98,96%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,188,"1,56%",Iván Cepeda Castro
+94,Guainía,50,36900,12134,"32,88%",24766,"67,11%",12009,"98,96%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,134,"1,11%",Iván Cepeda Castro
+94,Guainía,50,36900,12134,"32,88%",24766,"67,11%",12009,"98,96%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,112,"0,93%",Iván Cepeda Castro
+94,Guainía,50,36900,12134,"32,88%",24766,"67,11%",12009,"98,96%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,44,"0,36%",Iván Cepeda Castro
+94,Guainía,50,36900,12134,"32,88%",24766,"67,11%",12009,"98,96%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,31,"0,25%",Iván Cepeda Castro
+94,Guainía,50,36900,12134,"32,88%",24766,"67,11%",12009,"98,96%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,21,"0,17%",Iván Cepeda Castro
+94,Guainía,50,36900,12134,"32,88%",24766,"67,11%",12009,"98,96%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,16,"0,13%",Iván Cepeda Castro
+94,Guainía,50,36900,12134,"32,88%",24766,"67,11%",12009,"98,96%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,14,"0,11%",Iván Cepeda Castro
+94,Guainía,50,36900,12134,"32,88%",24766,"67,11%",12009,"98,96%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,4,"0,03%",Iván Cepeda Castro
+94,Guainía,50,36900,12134,"32,88%",24766,"67,11%",12009,"98,96%",,,,Votos en Blanco,,247,"2,05%",Iván Cepeda Castro
+94,Guainía,50,36900,12134,"32,88%",24766,"67,11%",12009,"98,96%",,,,Votos Nulos,,82,"0,67%",Iván Cepeda Castro
+94,Guainía,50,36900,12134,"32,88%",24766,"67,11%",12009,"98,96%",,,,Votos No Marcados,,43,"0,35%",Iván Cepeda Castro
+95,Guaviare,54,69304,34951,"50,43%",34353,"49,56%",34074,"97,49%",,,,Votos No Marcados,,152,"0,43%",Abelardo De La Espriella Osorio
+95,Guaviare,54,69304,34951,"50,43%",34353,"49,56%",34074,"97,49%",,,,Votos Nulos,,725,"2,07%",Abelardo De La Espriella Osorio
+95,Guaviare,54,69304,34951,"50,43%",34353,"49,56%",34074,"97,49%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,12677,"37,20%",Abelardo De La Espriella Osorio
+95,Guaviare,54,69304,34951,"50,43%",34353,"49,56%",34074,"97,49%",,,,Votos en Blanco,,1113,"3,26%",Abelardo De La Espriella Osorio
+95,Guaviare,54,69304,34951,"50,43%",34353,"49,56%",34074,"97,49%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,16,"0,04%",Abelardo De La Espriella Osorio
+95,Guaviare,54,69304,34951,"50,43%",34353,"49,56%",34074,"97,49%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,20,"0,05%",Abelardo De La Espriella Osorio
+95,Guaviare,54,69304,34951,"50,43%",34353,"49,56%",34074,"97,49%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,16060,"47,13%",Abelardo De La Espriella Osorio
+95,Guaviare,54,69304,34951,"50,43%",34353,"49,56%",34074,"97,49%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,41,"0,12%",Abelardo De La Espriella Osorio
+95,Guaviare,54,69304,34951,"50,43%",34353,"49,56%",34074,"97,49%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,45,"0,13%",Abelardo De La Espriella Osorio
+95,Guaviare,54,69304,34951,"50,43%",34353,"49,56%",34074,"97,49%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,33,"0,09%",Abelardo De La Espriella Osorio
+95,Guaviare,54,69304,34951,"50,43%",34353,"49,56%",34074,"97,49%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,90,"0,26%",Abelardo De La Espriella Osorio
+95,Guaviare,54,69304,34951,"50,43%",34353,"49,56%",34074,"97,49%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,298,"0,87%",Abelardo De La Espriella Osorio
+95,Guaviare,54,69304,34951,"50,43%",34353,"49,56%",34074,"97,49%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,754,"2,21%",Abelardo De La Espriella Osorio
+95,Guaviare,54,69304,34951,"50,43%",34353,"49,56%",34074,"97,49%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,835,"2,45%",Abelardo De La Espriella Osorio
+95,Guaviare,54,69304,34951,"50,43%",34353,"49,56%",34074,"97,49%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,2016,"5,91%",Abelardo De La Espriella Osorio
+95,Guaviare,54,69304,34951,"50,43%",34353,"49,56%",34074,"97,49%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,76,"0,22%",Abelardo De La Espriella Osorio
+97,Vaupés,68,26110,9254,"35,44%",16856,"64,55%",9178,"99,17%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,12,"0,13%",Iván Cepeda Castro
+97,Vaupés,68,26110,9254,"35,44%",16856,"64,55%",9178,"99,17%",,,,Votos No Marcados,,30,"0,32%",Iván Cepeda Castro
+97,Vaupés,68,26110,9254,"35,44%",16856,"64,55%",9178,"99,17%",,,,Votos Nulos,,46,"0,49%",Iván Cepeda Castro
+97,Vaupés,68,26110,9254,"35,44%",16856,"64,55%",9178,"99,17%",,,,Votos en Blanco,,141,"1,53%",Iván Cepeda Castro
+97,Vaupés,68,26110,9254,"35,44%",16856,"64,55%",9178,"99,17%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,3,"0,03%",Iván Cepeda Castro
+97,Vaupés,68,26110,9254,"35,44%",16856,"64,55%",9178,"99,17%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,5,"0,05%",Iván Cepeda Castro
+97,Vaupés,68,26110,9254,"35,44%",16856,"64,55%",9178,"99,17%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,8,"0,08%",Iván Cepeda Castro
+97,Vaupés,68,26110,9254,"35,44%",16856,"64,55%",9178,"99,17%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,16,"0,17%",Iván Cepeda Castro
+97,Vaupés,68,26110,9254,"35,44%",16856,"64,55%",9178,"99,17%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,6932,"75,52%",Iván Cepeda Castro
+97,Vaupés,68,26110,9254,"35,44%",16856,"64,55%",9178,"99,17%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,52,"0,56%",Iván Cepeda Castro
+97,Vaupés,68,26110,9254,"35,44%",16856,"64,55%",9178,"99,17%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,53,"0,57%",Iván Cepeda Castro
+97,Vaupés,68,26110,9254,"35,44%",16856,"64,55%",9178,"99,17%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,69,"0,75%",Iván Cepeda Castro
+97,Vaupés,68,26110,9254,"35,44%",16856,"64,55%",9178,"99,17%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,147,"1,60%",Iván Cepeda Castro
+97,Vaupés,68,26110,9254,"35,44%",16856,"64,55%",9178,"99,17%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,344,"3,74%",Iván Cepeda Castro
+97,Vaupés,68,26110,9254,"35,44%",16856,"64,55%",9178,"99,17%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,1379,"15,02%",Iván Cepeda Castro
+97,Vaupés,68,26110,9254,"35,44%",16856,"64,55%",9178,"99,17%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,17,"0,18%",Iván Cepeda Castro
+99,Vichada,72,57355,21571,"37,60%",35784,"62,39%",21307,"98,77%",,,,Votos en Blanco,,334,"1,56%",Iván Cepeda Castro
+99,Vichada,72,57355,21571,"37,60%",35784,"62,39%",21307,"98,77%",5,10,79140442,Gustavo Matamoros Camacho,Mila María Paz Campaz,6,"0,02%",Iván Cepeda Castro
+99,Vichada,72,57355,21571,"37,60%",35784,"62,39%",21307,"98,77%",12,13,11794488,Luis Gilberto Murillo Urrutia,Luz María Zapata Zapata,19,"0,08%",Iván Cepeda Castro
+99,Vichada,72,57355,21571,"37,60%",35784,"62,39%",21307,"98,77%",9,7,66921526,Sondra Macollins Garvin Pinto,Leonardo Karam Helo,25,"0,11%",Iván Cepeda Castro
+99,Vichada,72,57355,21571,"37,60%",35784,"62,39%",21307,"98,77%",13,9,85448338,Carlos Eduardo Caicedo Omar,Nelson Javier Alarcón Suárez,29,"0,13%",Iván Cepeda Castro
+99,Vichada,72,57355,21571,"37,60%",35784,"62,39%",21307,"98,77%",6,8,79289575,Roy Leonardo Barreras Montealegre,Martha Lucía Zamora Ávila,35,"0,16%",Iván Cepeda Castro
+99,Vichada,72,57355,21571,"37,60%",35784,"62,39%",21307,"98,77%",4,6,8319134,Miguel Uribe Londoño,Luisa Fernanda Villegas Araque,35,"0,16%",Iván Cepeda Castro
+99,Vichada,72,57355,21571,"37,60%",35784,"62,39%",21307,"98,77%",3,12,70546658,Sergio Fajardo Valderrama,Edna Cristina del Socorro Bonilla Seba,293,"1,37%",Iván Cepeda Castro
+99,Vichada,72,57355,21571,"37,60%",35784,"62,39%",21307,"98,77%",11,2,51992648,Claudia López,Leonardo Humberto Huerta Gutiérrez,92,"0,43%",Iván Cepeda Castro
+99,Vichada,72,57355,21571,"37,60%",35784,"62,39%",21307,"98,77%",8,3,98567762,Raúl Santiago Botero Jaramillo,Carlos Fernando Cuevas Romero,312,"1,46%",Iván Cepeda Castro
+99,Vichada,72,57355,21571,"37,60%",35784,"62,39%",21307,"98,77%",2,11,25280205,Paloma Valencia Laserna,Juan Daniel Oviedo Arango,954,"4,47%",Iván Cepeda Castro
+99,Vichada,72,57355,21571,"37,60%",35784,"62,39%",21307,"98,77%",10,4,11004242,Abelardo De La Espriella Osorio,José Manuel Restrepo Abondano,9334,"43,80%",Iván Cepeda Castro
+99,Vichada,72,57355,21571,"37,60%",35784,"62,39%",21307,"98,77%",7,1,79262397,Iván Cepeda Castro,Aida Marina Quilcué Vivas,9769,"45,84%",Iván Cepeda Castro
+99,Vichada,72,57355,21571,"37,60%",35784,"62,39%",21307,"98,77%",,,,Votos Nulos,,169,"0,78%",Iván Cepeda Castro
+99,Vichada,72,57355,21571,"37,60%",35784,"62,39%",21307,"98,77%",14,5,79960663,Óscar Mauricio Lizcano Arango,Pedro Luis de la Torre Marquez,70,"0,32%",Iván Cepeda Castro
+99,Vichada,72,57355,21571,"37,60%",35784,"62,39%",21307,"98,77%",,,,Votos No Marcados,,95,"0,44%",Iván Cepeda Castro

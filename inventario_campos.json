@@ -1,0 +1,1258 @@
+{
+  "generado": "2026-06-04T16:26:52.110732",
+  "total_muestra": 13,
+  "total_campos": 109,
+  "base_url": "https://resultados.registraduria.gov.co/json/ACT/PR",
+  "inventario": {
+    "elec": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "1"
+      ],
+      "constante": true
+    },
+    "amb": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "05001",
+        "13001",
+        "68001",
+        "54001",
+        "17001"
+      ],
+      "constante": false
+    },
+    "tope": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "1",
+        "2"
+      ],
+      "constante": false
+    },
+    "numact": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "23",
+        "16",
+        "13",
+        "14",
+        "24"
+      ],
+      "constante": false
+    },
+    "numdep": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "25",
+        "19",
+        "13",
+        "15",
+        "27"
+      ],
+      "constante": false
+    },
+    "iscircus": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "0",
+        "1"
+      ],
+      "constante": false
+    },
+    "mdhm": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "05311806",
+        "05311741",
+        "05311716",
+        "05311730",
+        "05311816"
+      ],
+      "constante": false
+    },
+    "shc": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "0"
+      ],
+      "constante": true
+    },
+    "totales": {
+      "tipo": "dict[1 keys]",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [],
+      "constante": false
+    },
+    "totales.act": {
+      "tipo": "dict[21 keys]",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [],
+      "constante": false
+    },
+    "totales.act.metota": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "2518",
+        "1090",
+        "64",
+        "150",
+        "271"
+      ],
+      "constante": false
+    },
+    "totales.act.mesesc": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "2518",
+        "1090",
+        "64",
+        "150",
+        "271"
+      ],
+      "constante": false
+    },
+    "totales.act.pmesesc": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "100%"
+      ],
+      "constante": true
+    },
+    "totales.act.meserr": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "0"
+      ],
+      "constante": true
+    },
+    "totales.act.centota": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "866447",
+        "374004",
+        "19993",
+        "48325",
+        "88487"
+      ],
+      "constante": false
+    },
+    "totales.act.carg": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "0"
+      ],
+      "constante": true
+    },
+    "totales.act.cargElectos": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "0"
+      ],
+      "constante": true
+    },
+    "totales.act.cargEmpatados": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "0"
+      ],
+      "constante": true
+    },
+    "totales.act.cargtota": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "0"
+      ],
+      "constante": true
+    },
+    "totales.act.votant": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "420599",
+        "208585",
+        "7511",
+        "25927",
+        "41145"
+      ],
+      "constante": false
+    },
+    "totales.act.pvotant": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "48,54%",
+        "55,77%",
+        "37,56%",
+        "53,65%",
+        "46,49%"
+      ],
+      "constante": false
+    },
+    "totales.act.absten": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "445848",
+        "165419",
+        "12482",
+        "22398",
+        "47342"
+      ],
+      "constante": false
+    },
+    "totales.act.pabsten": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "51,45%",
+        "44,22%",
+        "62,43%",
+        "46,34%",
+        "53,50%"
+      ],
+      "constante": false
+    },
+    "totales.act.votnul": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "1944",
+        "1263",
+        "38",
+        "554",
+        "857"
+      ],
+      "constante": false
+    },
+    "totales.act.pvotnul": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "0,46%",
+        "0,60%",
+        "0,50%",
+        "2,13%",
+        "2,08%"
+      ],
+      "constante": false
+    },
+    "totales.act.votnma": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "545",
+        "314",
+        "23",
+        "102",
+        "150"
+      ],
+      "constante": false
+    },
+    "totales.act.pvotnma": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "0,12%",
+        "0,15%",
+        "0,30%",
+        "0,39%",
+        "0,36%"
+      ],
+      "constante": false
+    },
+    "totales.act.votblan": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "7905",
+        "3075",
+        "121",
+        "835",
+        "789"
+      ],
+      "constante": false
+    },
+    "totales.act.pvotblan": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "1,89%",
+        "1,48%",
+        "1,62%",
+        "3,30%",
+        "1,96%"
+      ],
+      "constante": false
+    },
+    "totales.act.votval": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "418110",
+        "207008",
+        "7450",
+        "25271",
+        "40138"
+      ],
+      "constante": false
+    },
+    "totales.act.pvotval": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "99,40%",
+        "99,24%",
+        "99,18%",
+        "97,46%",
+        "97,55%"
+      ],
+      "constante": false
+    },
+    "camaras": {
+      "tipo": "list[1]",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [],
+      "constante": false
+    },
+    "camaras.__len__": {
+      "tipo": "int (longitud lista)",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "1"
+      ],
+      "constante": true
+    },
+    "camaras[0].cam": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "0"
+      ],
+      "constante": true
+    },
+    "camaras[0].cir": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "0",
+        "1"
+      ],
+      "constante": false
+    },
+    "camaras[0].carg": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "0"
+      ],
+      "constante": true
+    },
+    "camaras[0].cargElectos": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "0"
+      ],
+      "constante": true
+    },
+    "camaras[0].cargEmpatados": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "0"
+      ],
+      "constante": true
+    },
+    "camaras[0].cargtota": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        ""
+      ],
+      "constante": true
+    },
+    "camaras[0].totales": {
+      "tipo": "dict[1 keys]",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [],
+      "constante": false
+    },
+    "camaras[0].totales.act": {
+      "tipo": "dict[13 keys]",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [],
+      "constante": false
+    },
+    "camaras[0].totales.act.votant": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "420599",
+        "208585",
+        "7511",
+        "25927",
+        "41145"
+      ],
+      "constante": false
+    },
+    "camaras[0].totales.act.pvotant": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "48,54%",
+        "55,77%",
+        "37,56%",
+        "53,65%",
+        "46,49%"
+      ],
+      "constante": false
+    },
+    "camaras[0].totales.act.votnul": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "1944",
+        "1263",
+        "38",
+        "554",
+        "857"
+      ],
+      "constante": false
+    },
+    "camaras[0].totales.act.pvotnul": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "0,46%",
+        "0,60%",
+        "0,50%",
+        "2,13%",
+        "2,08%"
+      ],
+      "constante": false
+    },
+    "camaras[0].totales.act.votnma": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "545",
+        "314",
+        "23",
+        "102",
+        "150"
+      ],
+      "constante": false
+    },
+    "camaras[0].totales.act.pvotnma": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "0,12%",
+        "0,15%",
+        "0,30%",
+        "0,39%",
+        "0,36%"
+      ],
+      "constante": false
+    },
+    "camaras[0].totales.act.votbla": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "7905",
+        "3075",
+        "121",
+        "835",
+        "789"
+      ],
+      "constante": false
+    },
+    "camaras[0].totales.act.pvotbla": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "1,89%",
+        "1,48%",
+        "1,62%",
+        "3,30%",
+        "1,96%"
+      ],
+      "constante": false
+    },
+    "camaras[0].totales.act.votcan": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "410205",
+        "203933",
+        "7329",
+        "24436",
+        "39349"
+      ],
+      "constante": false
+    },
+    "camaras[0].totales.act.pvotcan": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "98,10%",
+        "98,51%",
+        "98,37%",
+        "96,69%",
+        "98,03%"
+      ],
+      "constante": false
+    },
+    "camaras[0].totales.act.votval": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "418110",
+        "207008",
+        "7450",
+        "25271",
+        "40138"
+      ],
+      "constante": false
+    },
+    "camaras[0].totales.act.pvotval": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "99,40%",
+        "99,24%",
+        "99,18%",
+        "97,46%",
+        "97,55%"
+      ],
+      "constante": false
+    },
+    "camaras[0].totales.act.pvotcam": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "0%"
+      ],
+      "constante": true
+    },
+    "camaras[0].partotabla": {
+      "tipo": "list[13]",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [],
+      "constante": false
+    },
+    "camaras[0].partotabla.__len__": {
+      "tipo": "int (longitud lista)",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "13"
+      ],
+      "constante": true
+    },
+    "camaras[0].partotabla[0].act": {
+      "tipo": "dict[8 keys]",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [],
+      "constante": false
+    },
+    "camaras[0].partotabla[0].act.codpar": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "7",
+        "10"
+      ],
+      "constante": false
+    },
+    "camaras[0].partotabla[0].act.cam": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "0"
+      ],
+      "constante": true
+    },
+    "camaras[0].partotabla[0].act.vot": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "239504",
+        "104497",
+        "5531",
+        "12040",
+        "29900"
+      ],
+      "constante": false
+    },
+    "camaras[0].partotabla[0].act.pvot": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "57,28%",
+        "50,47%",
+        "74,24%",
+        "47,64%",
+        "74,49%"
+      ],
+      "constante": false
+    },
+    "camaras[0].partotabla[0].act.carg": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "0"
+      ],
+      "constante": true
+    },
+    "camaras[0].partotabla[0].act.cargElectos": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "0"
+      ],
+      "constante": true
+    },
+    "camaras[0].partotabla[0].act.cargEmpatados": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "0"
+      ],
+      "constante": true
+    },
+    "camaras[0].partotabla[0].act.cantotabla": {
+      "tipo": "list[1]",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [],
+      "constante": false
+    },
+    "camaras[0].partotabla[0].act.cantotabla.__len__": {
+      "tipo": "int (longitud lista)",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "1"
+      ],
+      "constante": true
+    },
+    "camaras[0].partotabla[0].act.cantotabla[0].amb": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "05001",
+        "13001",
+        "68001",
+        "54001",
+        "17001"
+      ],
+      "constante": false
+    },
+    "camaras[0].partotabla[0].act.cantotabla[0].codcan": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "1",
+        "4"
+      ],
+      "constante": false
+    },
+    "camaras[0].partotabla[0].act.cantotabla[0].sorteo": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "1",
+        "5"
+      ],
+      "constante": false
+    },
+    "camaras[0].partotabla[0].act.cantotabla[0].cedula": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "79262397",
+        "11004242"
+      ],
+      "constante": false
+    },
+    "camaras[0].partotabla[0].act.cantotabla[0].nomcan": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "IVÁN",
+        "ABELARDO"
+      ],
+      "constante": false
+    },
+    "camaras[0].partotabla[0].act.cantotabla[0].apecan": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "CEPEDA CASTRO",
+        "DE LA ESPRIELLA"
+      ],
+      "constante": false
+    },
+    "camaras[0].partotabla[0].act.cantotabla[0].nomcan2": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "AIDA MARINA",
+        "JOSÉ MANUEL"
+      ],
+      "constante": false
+    },
+    "camaras[0].partotabla[0].act.cantotabla[0].apecan2": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "QUILCUE VIVAS",
+        "RESTREPO ABONDANO"
+      ],
+      "constante": false
+    },
+    "camaras[0].partotabla[0].act.cantotabla[0].vot": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "239504",
+        "104497",
+        "5531",
+        "12040",
+        "29900"
+      ],
+      "constante": false
+    },
+    "camaras[0].partotabla[0].act.cantotabla[0].pvot": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "57,28%",
+        "50,47%",
+        "74,24%",
+        "47,64%",
+        "74,49%"
+      ],
+      "constante": false
+    },
+    "camaras[0].partotabla[0].act.cantotabla[0].carg": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "0"
+      ],
+      "constante": true
+    },
+    "camaras[0].partotabla[0].act.cantotabla[0].pref": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "1"
+      ],
+      "constante": true
+    },
+    "camaras[0].partotabla[0].act.cantotabla[0].empate": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "0"
+      ],
+      "constante": true
+    },
+    "camaras[0].mapagan": {
+      "tipo": "list[0]",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [],
+      "constante": false
+    },
+    "camaras[0].mapagan.__len__": {
+      "tipo": "int (longitud lista)",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "0",
+        "34"
+      ],
+      "constante": false
+    },
+    "historico": {
+      "tipo": "list[23]",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [],
+      "constante": false
+    },
+    "historico.__len__": {
+      "tipo": "int (longitud lista)",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "23",
+        "16",
+        "13",
+        "14",
+        "24"
+      ],
+      "constante": false
+    },
+    "historico[0].numact": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "22",
+        "15",
+        "12",
+        "13",
+        "23"
+      ],
+      "constante": false
+    },
+    "historico[0].numdep": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "23",
+        "16",
+        "12",
+        "14",
+        "20"
+      ],
+      "constante": false
+    },
+    "historico[0].mdhm": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "05311756",
+        "05311726",
+        "05311711",
+        "05311725",
+        "05311755"
+      ],
+      "constante": false
+    },
+    "historico[0].mesesc": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "2517",
+        "1089",
+        "63",
+        "149",
+        "269"
+      ],
+      "constante": false
+    },
+    "historico[0].mesfalt": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "1",
+        "2",
+        "4"
+      ],
+      "constante": false
+    },
+    "historico[0].pvotant": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        ""
+      ],
+      "constante": true
+    },
+    "dept": {
+      "tipo": "str",
+      "apariciones": 13,
+      "total_muestra": 13,
+      "frecuencia_pct": 100.0,
+      "ejemplos": [
+        "05",
+        "13",
+        "68",
+        "54",
+        "17"
+      ],
+      "constante": false
+    },
+    "camaras[0].mapagan[0].amb": {
+      "tipo": "str",
+      "apariciones": 1,
+      "total_muestra": 13,
+      "frecuencia_pct": 7.7,
+      "ejemplos": [
+        "60"
+      ],
+      "constante": true
+    },
+    "camaras[0].mapagan[0].codpar": {
+      "tipo": "str",
+      "apariciones": 1,
+      "total_muestra": 13,
+      "frecuencia_pct": 7.7,
+      "ejemplos": [
+        "7"
+      ],
+      "constante": true
+    },
+    "camaras[0].mapagan[0].vot": {
+      "tipo": "str",
+      "apariciones": 1,
+      "total_muestra": 13,
+      "frecuencia_pct": 7.7,
+      "ejemplos": [
+        "13954"
+      ],
+      "constante": true
+    },
+    "camaras[0].mapagan[0].pvot": {
+      "tipo": "str",
+      "apariciones": 1,
+      "total_muestra": 13,
+      "frecuencia_pct": 7.7,
+      "ejemplos": [
+        "55,31%"
+      ],
+      "constante": true
+    },
+    "camaras[0].mapagan[0].votant": {
+      "tipo": "str",
+      "apariciones": 1,
+      "total_muestra": 13,
+      "frecuencia_pct": 7.7,
+      "ejemplos": [
+        "25557"
+      ],
+      "constante": true
+    },
+    "camaras[0].mapagan[0].pvotant": {
+      "tipo": "str",
+      "apariciones": 1,
+      "total_muestra": 13,
+      "frecuencia_pct": 7.7,
+      "ejemplos": [
+        "44,62%"
+      ],
+      "constante": true
+    },
+    "camaras[0].mapagan[0].votcan": {
+      "tipo": "str",
+      "apariciones": 1,
+      "total_muestra": 13,
+      "frecuencia_pct": 7.7,
+      "ejemplos": [
+        "24748"
+      ],
+      "constante": true
+    },
+    "camaras[0].mapagan[0].mesesc": {
+      "tipo": "str",
+      "apariciones": 1,
+      "total_muestra": 13,
+      "frecuencia_pct": 7.7,
+      "ejemplos": [
+        "176"
+      ],
+      "constante": true
+    },
+    "camaras[0].mapagan[0].pmesesc": {
+      "tipo": "str",
+      "apariciones": 1,
+      "total_muestra": 13,
+      "frecuencia_pct": 7.7,
+      "ejemplos": [
+        "100%"
+      ],
+      "constante": true
+    },
+    "camaras[0].mapagan[0].carg": {
+      "tipo": "str",
+      "apariciones": 1,
+      "total_muestra": 13,
+      "frecuencia_pct": 7.7,
+      "ejemplos": [
+        "0"
+      ],
+      "constante": true
+    },
+    "camaras[0].mapagan[0].nombre": {
+      "tipo": "str",
+      "apariciones": 1,
+      "total_muestra": 13,
+      "frecuencia_pct": 7.7,
+      "ejemplos": [
+        "AMAZONAS"
+      ],
+      "constante": true
+    },
+    "camaras[0].mapagan[0].hayEmpate": {
+      "tipo": "str",
+      "apariciones": 1,
+      "total_muestra": 13,
+      "frecuencia_pct": 7.7,
+      "ejemplos": [
+        "0"
+      ],
+      "constante": true
+    },
+    "camaras[0].mapagan[0].cantotabla": {
+      "tipo": "dict[6 keys]",
+      "apariciones": 1,
+      "total_muestra": 13,
+      "frecuencia_pct": 7.7,
+      "ejemplos": [],
+      "constante": false
+    },
+    "camaras[0].mapagan[0].cantotabla.codcan": {
+      "tipo": "str",
+      "apariciones": 1,
+      "total_muestra": 13,
+      "frecuencia_pct": 7.7,
+      "ejemplos": [
+        "1"
+      ],
+      "constante": true
+    },
+    "camaras[0].mapagan[0].cantotabla.sorteo": {
+      "tipo": "str",
+      "apariciones": 1,
+      "total_muestra": 13,
+      "frecuencia_pct": 7.7,
+      "ejemplos": [
+        "1"
+      ],
+      "constante": true
+    },
+    "camaras[0].mapagan[0].cantotabla.nomcan": {
+      "tipo": "str",
+      "apariciones": 1,
+      "total_muestra": 13,
+      "frecuencia_pct": 7.7,
+      "ejemplos": [
+        "IVÁN"
+      ],
+      "constante": true
+    },
+    "camaras[0].mapagan[0].cantotabla.apecan": {
+      "tipo": "str",
+      "apariciones": 1,
+      "total_muestra": 13,
+      "frecuencia_pct": 7.7,
+      "ejemplos": [
+        "CEPEDA CASTRO"
+      ],
+      "constante": true
+    },
+    "camaras[0].mapagan[0].cantotabla.nomcan2": {
+      "tipo": "str",
+      "apariciones": 1,
+      "total_muestra": 13,
+      "frecuencia_pct": 7.7,
+      "ejemplos": [
+        "AIDA MARINA"
+      ],
+      "constante": true
+    },
+    "camaras[0].mapagan[0].cantotabla.apecan2": {
+      "tipo": "str",
+      "apariciones": 1,
+      "total_muestra": 13,
+      "frecuencia_pct": 7.7,
+      "ejemplos": [
+        "QUILCUE VIVAS"
+      ],
+      "constante": true
+    }
+  }
+}

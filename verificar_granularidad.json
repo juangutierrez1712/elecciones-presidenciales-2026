@@ -1,0 +1,19 @@
+{
+  "fecha": "2026-06-11T14:40:50.371329",
+  "tipo_datos": "Escrutinio oficial (ACT) — NO preconteo",
+  "escrutinio_al_100": true,
+  "hay_datos_puestos": false,
+  "url_puestos": null,
+  "plataformas_activas": [
+    {
+      "url": "https://api-escrutinioscongreso2026.registraduria.gov.co/esc/v1/comisiones/general/1",
+      "descripcion": "API Escrutinios Congreso — comisiones",
+      "claves": "['listaComisiones', 'listaCorporaciones']"
+    },
+    {
+      "url": "https://resultados.registraduria.gov.co/json/web/config.json",
+      "descripcion": "Resultados — config.json",
+      "claves": "['alert', 'appStoreLinks', 'grupo', 'i18n', 'id', 'isOpen', 'minScrutinyDisplayPercentage', 'numeroDeAvance', 'numeroDeFase', 'polling', 'showMostVotedCandidates', 'showCargos', 'showCargosPorEleccion', 'source', 'version', 'versionNomenclator', 'versionPartidosColor', 'waterMark']"
+    }
+  ]
+}
